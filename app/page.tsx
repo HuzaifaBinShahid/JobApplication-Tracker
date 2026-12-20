@@ -5000,6 +5000,42 @@ const seededApplications: Application[] = [
         text: "Found by the daily Google scan"
       }
     ]
+  },
+  {
+    id: "freight-advisor-mern-2026-12-20",
+    company: "Freight Advisor",
+    role: "MERN Stack Developer",
+    location: "Lahore · On-site",
+    source: "Google site:linkedin.com/jobs (past 24 h)",
+    stage: "Draft",
+    appliedOn: "2026-12-20",
+    link: "https://www.linkedin.com/jobs/view/4502062898/",
+    nextAction: "Apply today (small companies close at ~30 applicants)",
+    notes: "Found by the past-week re-run of the Google search (posted 18 Dec, 31 applicants at scan, entry-level tag). Fits: MongoDB, Express, React, Node, TypeScript, REST APIs, Redux/Context, auth, Git/CI. Gaps: logistics or SaaS background is a plus (you have SaaS); years and pay not stated. Apply on LinkedIn (no email in the job).",
+    activity: [
+      {
+        date: "Dec 20",
+        text: "Found by the daily Google scan"
+      }
+    ]
+  },
+  {
+    id: "art-web-solution-junior-web-2026-12-20",
+    company: "Art Web Solution",
+    role: "Junior Web Developer",
+    location: "Karachi · On-site",
+    source: "Google site:linkedin.com/jobs (past 24 h)",
+    stage: "Draft",
+    appliedOn: "2026-12-20",
+    link: "https://www.linkedin.com/jobs/view/4502812545/",
+    nextAction: "Apply today (small companies close at ~30 applicants)",
+    notes: "Web design agency, 7 hours old and under 25 applicants at scan. Fits: front end plus Node, responsive sites, Git. Gaps: a junior role below your level (HTML/CSS/basic JS, PHP or Node), needs a move to Karachi, pay likely low. Apply on LinkedIn (no email in the job).",
+    activity: [
+      {
+        date: "Dec 20",
+        text: "Found by the daily Google scan"
+      }
+    ]
   }
 ];
 
@@ -6292,7 +6328,12 @@ const seededOutreach: Outreach[] = [
   {id: "delightful-ai-founders-2026-12-18", name: "Harshel Bahl / Jorge Campos", company: "Delightful AI", title: "Founders", region: "San Francisco · no role listed", linkedin: "https://delightfullabs.ai/careers", status: "Draft ready", angle: "They need web apps for a paid expert network; React/Next.js plus LLM API work fits.", researchNote: "Seed of USD 12.5M (Nava Ventures, a16z speedrun and others), 14 Dec 2026 (TheSaaSNews). Founded Aug 2026. Careers page is a general form. Likely US-first: ask about remote.", message: "Not drafted: write 4–5 lines in your own words (see angle)", shared: "Nothing sent"},
   {id: "manifest-founders-2026-12-18", name: "Alex Shaw / Ryan Marten / Andy Konwinski", company: "Manifest", title: "Founders", region: "Remote-US roles only · long shot", linkedin: "https://www.manifest.sh/careers", status: "Draft ready", angle: "Agent-evaluation tooling; only worth writing with an agent-evaluation angle.", researchNote: "Seed of USD 60M co-led by a16z and Laude Ventures, about 15 Dec 2026 (RecodeX, secondary source). Open engineering jobs are Senior Backend (Remote-US) and Senior Infrastructure (clearance). Careers email in the private list.", message: "Not drafted: write 4–5 lines in your own words (see angle)", shared: "Nothing sent"},
   {id: "ai-medsynthea-ai-engineer-2026-12-18", name: "Hiring team", company: "Medsynthea", title: "Artificial Intelligence Engineer", region: "Lahore · On-site · Entry level", linkedin: "https://www.linkedin.com/jobs/view/4502556203/", status: "Draft ready", angle: "Entry level in Lahore at an AI-agents company for US medical billing.", researchNote: "LinkedIn job, 18 Dec 2026, under 25 applicants at scan. Python, neural networks, NLP, TensorFlow/PyTorch, APIs, Docker. Gaps: Python and ML/DL model training. Apply on LinkedIn (no email in the job).", message: "Not drafted: email after your AI-engineering prep. The contact email is in your private list (Career/Job-Outreach/AI-Engineering-Posts.md).", shared: "Nothing sent", track: "ai-engineering"},
-  {id: "ai-tekminds-agentic-voice-2026-12-18", name: "HR", company: "TekMinds International", title: "AI Engineer – Agentic & Voice AI (US Healthcare)", region: "Karachi or Lahore · Hybrid 3 days · 2–5 yrs", linkedin: "https://www.linkedin.com/jobs/view/4502524505/", status: "Draft ready", angle: "Daily Claude Code use, LLM agents and shipped products match; they ask for something you built or automated with AI.", researchNote: "LinkedIn job, 18 Dec 2026, 172 applicants at scan. Java is the main language (gap); Playwright, voice AI and EMR work are pluses. Shift overlaps US Central. Email in the private list.", message: "Not drafted: email after your AI-engineering prep. The contact email is in your private list (Career/Job-Outreach/AI-Engineering-Posts.md).", shared: "Nothing sent", track: "ai-engineering"}
+  {id: "ai-tekminds-agentic-voice-2026-12-18", name: "HR", company: "TekMinds International", title: "AI Engineer – Agentic & Voice AI (US Healthcare)", region: "Karachi or Lahore · Hybrid 3 days · 2–5 yrs", linkedin: "https://www.linkedin.com/jobs/view/4502524505/", status: "Draft ready", angle: "Daily Claude Code use, LLM agents and shipped products match; they ask for something you built or automated with AI.", researchNote: "LinkedIn job, 18 Dec 2026, 172 applicants at scan. Java is the main language (gap); Playwright, voice AI and EMR work are pluses. Shift overlaps US Central. Email in the private list.", message: "Not drafted: email after your AI-engineering prep. The contact email is in your private list (Career/Job-Outreach/AI-Engineering-Posts.md).", shared: "Nothing sent", track: "ai-engineering"},
+  {id: "solid-trevor-keith-2026-12-20", name: "Trevor Keith", company: "Solid", title: "Founder and CEO", region: "San Francisco · no role listed (growing engineering and forward-deployed teams)", linkedin: "https://www.linkedin.com/in/trevorkeith/", status: "Draft ready", angle: "AI agents that run business work across web, desktop, mobile and API and call Claude Code/Codex: your scheduled agents at Boolmind, n8n and Claude Code certificate fit, and forward-deployed client delivery matches your Upwork record.", researchNote: "Seed of USD 6M co-led by Glasswing Ventures and Runa Capital, announced 17 Dec 2026 (solid.tech/news/seed-round; Presspool). The announcement says the money grows engineering and forward-deployed teams. No job board found. Email in the private list (the contact link on the announcement page).", message: "Not drafted: write 4–5 lines in your own words (see angle)", shared: "Nothing sent"},
+  {id: "matys-founders-2026-12-20", name: "Amine Mezzour / Adil Baaj", company: "Matys", title: "Co-founders (CEO / data engineering)", region: "Remote unknown · no role listed", linkedin: "https://www.linkedin.com/company/matys-ai/", status: "Draft ready", angle: "An AI data analyst that goes beyond dashboards: your live dashboards and AI SaaS front ends at Boolmind are the link.", researchNote: "Pre-seed of USD 3M (Global Founders Capital, Drysdale, Origins, Kima Ventures, OPRTRS Club), announced 16 Dec 2026 (matys.ai blog, Vestbee). Works inside Claude, Codex and Slack; private beta. No careers page, no email published.", message: "Not drafted: write 4–5 lines in your own words (see angle)", shared: "Nothing sent"},
+  {id: "lumier-alan-nowogrodski-2026-12-20", name: "Alan Nowogrodski", company: "Lumier", title: "CEO", region: "Toronto · team of 6 · no jobs listed", linkedin: "https://www.linkedin.com/in/alannowogrodski/", status: "Draft ready", angle: "AI studio that turns an idea into a finished, editable video: your AI-Video-Maker project plus React front ends for AI SaaS.", researchNote: "Seed of USD 4.6M led by Version One Ventures (YC, Pioneer Fund and others), announced 14 Dec 2026 (Presspool, EIN Presswire). YC company page lists no jobs. No email published.", message: "Not drafted: write 4–5 lines in your own words (see angle)", shared: "Nothing sent"},
+  {id: "freebuff-founders-2026-12-20", name: "James Grugett / Josh Park", company: "Freebuff", title: "CEO / CTO", region: "San Francisco only · long shot", linkedin: "https://www.ycombinator.com/companies/freebuff/jobs", status: "Draft ready", angle: "Free coding agent that also builds websites: repocards is your developer-tool proof. Only if they hire remote or sponsor.", researchNote: "Series A of USD 13.3M led by Standard Capital (YC and Vercel joined), announced 15 Dec 2026 (Presspool, SiliconANGLE). Open roles all in San Francisco (Design Engineer, new grads ok). No email published.", message: "Not drafted: write 4–5 lines in your own words (see angle)", shared: "Nothing sent"},
+  {id: "ai-pixelplus-fullstack-ai-engineer-2026-12-20", name: "Hiring team", company: "PixelPlus", title: "Full-Stack AI Engineer (Next.js / Claude API), 6-week contract", region: "Remote · Lahore / Pakistan · experience not stated", linkedin: "https://www.linkedin.com/jobs/view/4500350370/", status: "Draft ready", angle: "Your exact stack: Next.js App Router, TypeScript, Supabase and LLM APIs; they ask for 1–2 live Next.js + LLM apps. Short contract with immediate start, so it may not wait for your prep.", researchNote: "LinkedIn job, posted 15 Dec 2026, 29 applicants at scan. MVP of a stealth creative SaaS: Claude structured outputs to generate HTML/Tailwind and SVG, canvas editor, Playwright export, Supabase auth/RLS, Stripe credits. Gaps: canvas/SVG editors, headless export, Stripe metering. Email in the private list (check the domain spelling).", message: "Not drafted: email after your AI-engineering prep. The contact email is in your private list (Career/Job-Outreach/AI-Engineering-Posts.md).", shared: "Nothing sent", track: "ai-engineering"}
 ];
 
 const stageTone: Record<Stage, string> = {
