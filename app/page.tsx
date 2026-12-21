@@ -43,6 +43,7 @@ type Outreach = {
 const stages: Stage[] = ["Applied", "Awaiting reply", "Interview", "Offer", "Rejected", "Closed", "Draft"];
 
 const seededApplications: Application[] = [
+  {"id": "4xp-tech-web-developer-2026-11-30", "company": "4XP Tech", "role": "Web Developer (WordPress)", "location": "Lahore · interview on Zoom", "source": "Careers email", "stage": "Interview", "appliedOn": "2026-11-30", "link": "https://4xportal.com", "nextAction": "Decide: send the apology draft in Gmail and do the WordPress test, or let it go", "due": "2026-12-22", "notes": "Shortlisted 2 Dec: first interview 3 Dec + a WordPress test (3-page site with Elementor/Divi/WPBakery, 3 h, screen recording). Not done or answered. Apology draft saved in Gmail Drafts. You have no WordPress experience yet.", "activity": [{"date": "Nov 30", "text": "Applied by email"}, {"date": "Dec 2", "text": "Interview invitation + WordPress test"}, {"date": "Dec 21", "text": "Apology draft saved (not sent)"}]},
   {"id": "beyond-chatter-podcast-website-2026-12-21", "company": "Beyond Chatter (podcast, Isha Dalmia)", "role": "Freelance Website Developer (podcast site)", "location": "Remote · Freelance project", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/isha-dalmia-30b876281_websitedevelopment-freelancers-podcast-share-7540669775962685440-_N2H/", "nextAction": "If she replies: get pages/style, send plan + timeline (decide your project rate first)", "due": "2026-12-24", "notes": "111 comments, mostly agencies. Said honestly no podcast site yet; pitched episode pages, auto-import from the podcast feed, platform links, SEO (Lighthouse 82→100). Sent Media X live link + Hopn. Frontend CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
   {"id": "hsj-solutions-full-stack-2026-12-21", "company": "HSJ Solutions", "role": "Full Stack Developer (MERN)", "location": "Johar Town, Lahore · On-site", "source": "LinkedIn post (Farah Ejaz) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/farah-ejaz_were-hiring-full-stack-developer-hsj-share-7540658090103345152-7abF/", "nextAction": "Wait for reply", "due": "2026-12-28", "notes": "Subject 'Application for Full Stack Developer'. 6+ months asked (entry-level pay likely). AWS basic stated. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
   {"id": "metalogics-full-stack-ai-2026-12-21", "company": "MetaLogics", "role": "Full Stack Developer (AI Engineering)", "location": "Remote (Pakistan)", "source": "LinkedIn post (Remote Jobs page) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/hiring-full-stack-developer-ai-engineering-share-7540123110633721856-Dbce/", "nextAction": "Wait for reply", "due": "2026-12-28", "notes": "Post lists PKR 100,000/month (below your PKR 250,000 ask). Gaps stated: no production RAG/embeddings, limited AWS. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
@@ -3263,18 +3264,26 @@ const seededApplications: Application[] = [
     id: "mobikart-web-developer-2026-11-18",
     company: "MobiKart.pk",
     role: "Web Developer (Next.js, Supabase)",
-    location: "Islamabad (asked remote/hybrid)",
+    location: "Islamabad · fully on-site",
     source: "LinkedIn post · email",
-    stage: "Applied",
+    stage: "Awaiting reply",
     appliedOn: "2026-11-18",
     link: "https://www.linkedin.com/search/results/content/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
-    notes: "Next.js 16, React 19, TS, Supabase; 2-4 yrs.",
+    nextAction: "Wait for shortlisting; follow up once on Dec 28 if silent",
+    due: "2026-12-28",
+    notes: "Next.js 16, React 19, TS, Supabase; 2-4 yrs. HR (1 Dec): on-site Islamabad only, profile under review. Confirmed on 21 Dec that you can relocate to Islamabad.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email from the hiring post"
+      },
+      {
+        date: "Dec 1",
+        text: "HR: under review, asked to confirm on-site Islamabad"
+      },
+      {
+        date: "Dec 21",
+        text: "Replied: yes, can relocate and start right away"
       }
     ]
   },
@@ -3857,10 +3866,14 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.programmersforce.com/contact-us",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
-    notes: "AI/software for banking and public sector. Emailed HR with a Full-Stack-Developer CV.",
+    nextAction: "Wait for the recruitment team (hrint.io); follow up once on Dec 28",
+    due: "2026-12-28",
+    notes: "AI/software for banking and public sector. Emailed HR with a Full-Stack-Developer CV. HR replied 19 Nov: send the resume to their recruitment team; sent 21 Dec.",
     activity: [
+      {
+        date: "Dec 21",
+        text: "CV sent to the recruitment team as HR asked"
+      },
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
