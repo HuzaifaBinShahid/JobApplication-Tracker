@@ -43,10 +43,13 @@ type Outreach = {
 const stages: Stage[] = ["Applied", "Awaiting reply", "Interview", "Offer", "Rejected", "Closed", "Draft"];
 
 const seededApplications: Application[] = [
+  {"id": "techyza-full-stack-ai-applied-2027-01-01", "company": "Techyza", "role": "Full-Stack / AI Developer", "location": "Remote · Pakistan · offices in Edinburgh and Rawalpindi", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://www.linkedin.com/in/nasir-naseer/", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "Sent live links as they asked. Said upfront: no ERP or POS work, and WordPress and PHP are not the main stack. Asked which stack they use.", "activity": [{"date": "Jan 1", "text": "Email sent with the Full Stack CV"}]},
+  {"id": "thedesigners-junior-full-stack-applied-2027-01-01", "company": "thedesigners", "role": "Junior Full-Stack Web Developer (freelance)", "location": "Remote · Freelance · studio in Bengaluru", "source": "LinkedIn post → Google form", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://www.linkedin.com/company/thedesigners-studio/posts/", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "One website for a hearing-care client. Said upfront: Square and Stripe, not Razorpay; no Zoho yet. The form takes no CV.", "activity": [{"date": "Jan 1", "text": "Applied on their Google form"}]},
+  {"id": "techorcoffee-full-stack-applied-2027-01-01", "company": "TechOrCoffee", "role": "Full-Stack Web Developer", "location": "Phagwara, India · asked if remote is fine", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://www.linkedin.com/company/techorcoffee/", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "The stack fits (React, Next.js, TypeScript, Node.js). Asked first whether someone in Lahore can work remotely.", "activity": [{"date": "Jan 1", "text": "Email sent with the Full Stack CV"}]},
   {"id": "suborder-freelance-react-native-applied-2026-12-31", "company": "SubOrder", "role": "Freelance Developer (React Native, Supabase)", "location": "Remote · Freelance · company in Bangalore", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-31", "link": "https://www.linkedin.com/company/suborder-in/", "nextAction": "Wait for a reply; follow up on Jan 7 if none", "due": "2027-01-07", "notes": "App for photographers, live on Google Play. Fit: React Native with Expo, React, Supabase, PostgreSQL. Said upfront: Twilio, Wix Studio and India's DPDP privacy law are new. Asked whether Pakistan is fine and how they pay.", "activity": [{"date": "Dec 31", "text": "Email sent with the React Native CV"}]},
   {"id": "dev3-technologies-full-stack-developer-applied-2026-12-31", "company": "DEV3 Technologies", "role": "Full Stack Developer (freelance or full-time)", "location": "Remote · any location · company in Chandigarh", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-31", "link": "https://www.linkedin.com/company/dev3-technologies/", "nextAction": "Wait for a reply; follow up on Jan 7 if none", "due": "2027-01-07", "notes": "At least 1 year asked. Fit: React/Next.js with Node.js, MongoDB, REST APIs. Said upfront: no PHP/Laravel, PostgreSQL rather than MySQL. Asked for freelance work per project first.", "activity": [{"date": "Dec 31", "text": "Email sent with the full stack CV"}]},
   {"id": "luudo-full-stack-typescript-automation-2026-12-31", "company": "Luudo LLC", "role": "Full-Stack Software Engineer (TypeScript, React, Automation)", "location": "Remote · worldwide · 20 hours a week", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-31", "link": "https://freehire.me/jobs/full-stack-software-engineer-typescript-react-automation-luudo-llc-ak2eebt2", "nextAction": "Apply on Torre (they accept applications only there; it needs an account)", "notes": "One-month paid trial, some overlap with US Eastern hours. Fit: React, Next.js, TypeScript, Node.js, SQL, webhooks, n8n. Gaps: WordPress upkeep, hosting and DNS, CRM integrations. They ask for one project link with a tradeoff, one production bug you fixed, your rate and your start date.", "activity": [{"date": "Dec 31", "text": "Found by the daily freehire scan"}]},
-  {"id": "qsource-frontend-engineer-2026-12-31", "company": "QSource", "role": "Software Development Engineer (Frontend)", "location": "Remote · 1-year contract · check location", "source": "Company careers page (found through LinkedIn)", "stage": "Draft", "appliedOn": "2026-12-31", "link": "https://q-source.odoo.com/jobs/software-development-engineer-frontend-1067-5092", "nextAction": "Apply with the form on their page and ask if Pakistan is accepted", "notes": "2-3 years, 3-4 hours of overlap with the client's team. Fit: React, TypeScript, REST APIs, AI chat screens, AI coding tools. Gaps: accessibility rules (WCAG, Section 508), tests, cloud and CI/CD. The LinkedIn post says remote, the page also shows the word onsite.", "activity": [{"date": "Dec 31", "text": "Found by the daily scan"}]},
+  {"id": "qsource-frontend-engineer-2026-12-31", "company": "QSource", "role": "Software Development Engineer (Frontend)", "location": "Remote · 1-year contract · check location", "source": "Company careers page (found through LinkedIn)", "stage": "Draft", "appliedOn": "2026-12-31", "link": "https://q-source.odoo.com/jobs/software-development-engineer-frontend-1067-5092", "nextAction": "Yours to do: the form asks you to sign a truth declaration yourself", "notes": "2-3 years, 3-4 hours of overlap with the client's team. Fit: React, TypeScript, REST APIs, AI chat screens, AI coding tools. Gaps: accessibility rules (WCAG, Section 508), tests, cloud and CI/CD. The LinkedIn post says remote, the page also shows the word onsite.", "activity": [{"date": "Dec 31", "text": "Found by the daily scan"}, {"date": "Jan 1", "text": "Checked the form: it needs a personal declaration"}]},
   {"id": "isysware-full-stack-developer-2026-12-31", "company": "iSysware", "role": "Full Stack Developer", "location": "Karachi · PECHS, on-site", "source": "LinkedIn post", "stage": "Draft", "appliedOn": "2026-12-31", "link": "https://www.linkedin.com/company/isysware/", "nextAction": "Send the CV on WhatsApp (number in the private list)", "notes": "Years not stated. Fit: React, TypeScript, Node.js, Express, PostgreSQL; React Native and AI tools are a plus. Gaps: Prisma, Electron, ERP or POS software. Their website is not live, so ask about the team and the pay first.", "activity": [{"date": "Dec 31", "text": "Found by the daily scan"}]},
   {"id": "mytech-react-native-developer-applied-2026-12-30", "company": "MyTech Solutions", "role": "React Native Developer", "location": "Remote · Pakistan", "source": "Company careers form", "link": "https://mytechrcm.com/showCareerDetail.html?id=18", "notes": "Closest match of their roles: 2+ years, 2 positions, deadline Jan 16. Said upfront: Redux Toolkit mainly on the web, production React Native since March 2026.", "activity": [{"date": "Dec 30", "text": "Form submitted with the React Native CV"}], "stage": "Applied", "appliedOn": "2026-12-30", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "due": "2027-01-06"},
   {"id": "cavryx-junior-full-stack-applied-2026-12-30", "company": "Cavryx Technologies", "role": "Junior Full Stack Developer", "location": "Remote · Pakistan", "source": "Company careers form", "link": "https://cavryx.co.uk/careers/junior-full-stack-developer", "notes": "Junior role at a new, small London company. Asked about a mid-level role and the pay range. Next step is a live session: explain repocards line by line and fix a bug without AI.", "activity": [{"date": "Dec 30", "text": "Form submitted with the full stack CV"}], "stage": "Applied", "appliedOn": "2026-12-30", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "due": "2027-01-06"},
@@ -58,15 +61,15 @@ const seededApplications: Application[] = [
   {"id": "ashlar-ai-native-full-stack-engineer-applied-2026-12-30", "company": "ASHLAR", "role": "AI-Native Full Stack Engineer", "location": "Lahore · on-site", "source": "LinkedIn post → general company email", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.linkedin.com/jobs/view/4505077228/", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "due": "2027-01-06", "notes": "A stretch: they want strong Python. Fit: React, React Native and Claude Code every day. Asked whether 1-2 or 5 years is right.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}]},
   {"id": "danvora-software-engineer-applied-2026-12-30", "company": "Danvora", "role": "Software Engineer (AI-assisted development)", "location": "Remote · Pakistan · 7 PM-4 AM", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.linkedin.com/company/danvora/", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "due": "2027-01-06", "notes": "1-2 years, night shift, coding test next. Said upfront: little AWS, Python only in a personal project. Asked for the pay range.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}]},
   {"id": "sprout-inc-full-stack-developer-2026-12-30", "company": "Sprout Inc.", "role": "Full Stack Developer", "location": "Remote · Pakistan", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-30", "link": "https://freehire.me/jobs/full-stack-developer-sprout-inc-emqsnjmt", "nextAction": "Find their own site first, then apply", "notes": "3+ years. Fit: React, Next.js, TypeScript, Node.js, PostgreSQL, MongoDB; LLM APIs and React Native are a plus. Gaps: Python/FastAPI, Docker, CI/CD. The Apply button goes through a job board; the company's own advert was not found.", "activity": [{"date": "Dec 30", "text": "Found by the daily freehire scan"}]},
-  {"id": "hr-ways-uk-property-jr-full-stack-2026-12-30", "company": "HR Ways (recruiter, UK property client)", "role": "Jr Full-Stack Engineer (Next.js, Azure, AI)", "location": "Karachi · on-site", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-30", "link": "https://freehire.me/jobs/junior-full-stack-engineer-next-js-app-router-prisma-azure-rag-claude-code-mcp-1-2-years-hr-ways-uk-client-karachi-hr-ways-uk-real-estate-tech-client-tptcvnwc", "nextAction": "Apply on their careers page (email in the private list)", "notes": "1-2 years, possible move to Dubai. Fit: Next.js, PostgreSQL, LLM APIs, Claude Code. Gaps: Azure, Prisma, vector databases/RAG, MCP servers.", "activity": [{"date": "Dec 30", "text": "Found by the daily freehire scan"}]},
+  {"id": "hr-ways-uk-property-jr-full-stack-2026-12-30", "company": "HR Ways (recruiter, UK property client)", "role": "Jr Full-Stack Engineer (Next.js, Azure, AI)", "location": "Karachi · on-site", "source": "freehire (company hiring systems)", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://freehire.me/jobs/junior-full-stack-engineer-next-js-app-router-prisma-azure-rag-claude-code-mcp-1-2-years-hr-ways-uk-client-karachi-hr-ways-uk-real-estate-tech-client-tptcvnwc", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "notes": "1-2 years, possible move to Dubai. Fit: Next.js, PostgreSQL, LLM APIs, Claude Code. Gaps: Azure, Prisma, vector databases/RAG, MCP servers.", "activity": [{"date": "Dec 30", "text": "Found by the daily freehire scan"}, {"date": "Jan 1", "text": "Email sent with the Full Stack CV"}], "due": "2027-01-08"},
   {"id": "10pearls-react-consultant-karachi-2026-12-30", "company": "10Pearls", "role": "Software Consultant, React (morning shift)", "location": "Karachi · on-site", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-30", "link": "https://freehire.me/jobs/software-consultant-react-morning-shift-10pearls-h73jedbr", "nextAction": "Apply on their form (over 100 people clicked Apply)", "notes": "2-4 years, banking client. Fit: React, REST APIs, state management; TypeScript and Next.js are a plus. Gap: front-end tests. A different 10Pearls role was applied for on Dec 23.", "activity": [{"date": "Dec 30", "text": "Found by the daily freehire scan"}]},
   {"id": "dream-weavers-full-stack-developer-2026-12-30", "company": "Dream Weavers", "role": "Full Stack Developer", "location": "Multan", "source": "Threads (@dreamweaversllc)", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.threads.com/@dreamweaversllc/post/DhhwZO6DVNN", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "notes": "Web, mobile and AI work for clients. Asked about the stack, the pay and remote work before going further.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}, {"date": "Dec 30", "text": "Found by the daily Threads scan"}], "due": "2027-01-06"},
   {"id": "team-zealancy-full-stack-developer-2026-12-29", "company": "Team Zealancy", "role": "Full Stack Developer", "location": "Karachi · in-house, 12 PM-9 PM", "source": "Google site:linkedin.com/jobs (past 24 h)", "stage": "Applied", "appliedOn": "2026-12-31", "link": "https://www.linkedin.com/jobs/view/4504789531/", "nextAction": "Wait for a reply; follow up on Jan 7 if none", "notes": "2-3 years. LinkedIn closed the job at 31 applicants, but the advert gives a CV address. Fit: MERN, React Native, n8n, APIs and webhooks. Said upfront: Linux servers, Docker and CI/CD are light, and not a UI designer. Offered to move to Karachi. No pay given.", "activity": [{"date": "Dec 31", "text": "Email sent with the full stack CV"}, {"date": "Dec 29", "text": "Found by the daily Google scan"}], "due": "2027-01-07"},
-  {"id": "yestonite-frontend-developer-2026-12-29", "company": "YesTonite", "role": "Frontend Developer", "location": "Remote · any country they can work with · Freelance", "source": "Company careers page (found through LinkedIn)", "stage": "Draft", "appliedOn": "2026-12-29", "link": "https://yestonite.com/jobs/frontend-developer", "nextAction": "Apply with the form on their page (closes Feb 28)", "due": "2027-02-28", "notes": "London dating app, launched October 2026. Paid per project. Asks 3+ years of React and TypeScript, Next.js in production, live links. Fit: a full match; lead with Lighthouse 82 to 100. They also want one page or app you are proud of. Agree the first project's price in writing.", "activity": [{"date": "Dec 29", "text": "Found by the daily scan"}]},
+  {"id": "yestonite-frontend-developer-2026-12-29", "company": "YesTonite", "role": "Frontend Developer", "location": "Remote · any country they can work with · Freelance", "source": "Company careers page (found through LinkedIn)", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://yestonite.com/jobs/frontend-developer", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "London dating app, launched October 2026. Paid per project. Asks 3+ years of React and TypeScript, Next.js in production, live links. Fit: a full match; lead with Lighthouse 82 to 100. They also want one page or app you are proud of. Agree the first project's price in writing. Said upfront: no site with as many as 44 languages yet.", "activity": [{"date": "Dec 29", "text": "Found by the daily scan"}, {"date": "Jan 1", "text": "Applied on their form with the Frontend CV"}]},
   {"id": "yestonite-mobile-app-developer-2026-12-29", "company": "YesTonite", "role": "Mobile App Developer (React Native, Expo)", "location": "Remote · any country they can work with · Freelance", "source": "Company careers page (found through LinkedIn)", "stage": "Draft", "appliedOn": "2026-12-29", "link": "https://yestonite.com/jobs/mobile-app-developer", "nextAction": "Apply for their Frontend role first and mention the two App Store apps", "due": "2027-02-28", "notes": "Next big step is their iPhone release. Fit: React Native, Expo, TypeScript, two apps in both stores. Gap: asks 3+ years of mobile development; production React Native started in March 2026.", "activity": [{"date": "Dec 29", "text": "Found by the daily scan"}]},
   {"id": "systems-limited-react-react-native-2026-12-29", "company": "Systems Limited", "role": "React & React Native Developer", "location": "Punjab, Pakistan", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-29", "link": "https://freehire.me/jobs/react-react-native-developer-systems-limited-xj2w6mlg", "nextAction": "Apply on LinkedIn, then message the poster (Numaira Rauf)", "notes": "Already over 200 applicants. Years not stated. Fit: React, React Native, Expo, TypeScript, Next.js, app store releases. Gaps: Detox and Jest tests, Fastlane, design tokens, accessibility rules.", "activity": [{"date": "Dec 29", "text": "Found by the daily scan"}]},
   {"id": "move-inn2stay-full-stack-ai-2026-12-29", "company": "Move-inn2stay Management UG", "role": "Full Stack Developer, AI and property management", "location": "Remote · Pakistan · Contract", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-29", "link": "https://freehire.me/jobs/full-stack-developer-for-ai-and-property-management-move-inn2stay-management-ug-sfuyyhbb", "nextAction": "Find the company's own advert before applying", "notes": "German company. 3 years or a strong portfolio, morning shift. Fit: TypeScript, React, Node.js, SQL, AI API work. Gap: tests and documentation. Check: the Apply button goes through two job boards and the original advert was not found.", "activity": [{"date": "Dec 29", "text": "Found by the daily scan"}]},
-  {"id": "corporate-stays-pms-integration-2026-12-29", "company": "Corporate Stays (Vladimir Suàrez)", "role": "Freelance PMS API integration (Guesty, Hostaway, Hostfully)", "location": "Remote · Freelance", "source": "Threads (@vlad2suarez)", "stage": "Draft", "appliedOn": "2026-12-29", "link": "https://www.threads.com/@vlad2suarez/post/DhgbJkNGHgy", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "Founder, 2,544 followers, post about 7 h old with 19 replies. Email in the private list. Fit: REST API integration in Node.js, booking flows at Hopn. Gaps: no work with these rental systems; he asks for a company. Offer one system first as a small paid step.", "activity": [{"date": "Dec 29", "text": "Found by the daily scan"}]},
+  {"id": "corporate-stays-pms-integration-2026-12-29", "company": "Corporate Stays (Vladimir Suàrez)", "role": "Freelance PMS API integration (Guesty, Hostaway, Hostfully)", "location": "Remote · Freelance", "source": "Threads (@vlad2suarez)", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://www.threads.com/@vlad2suarez/post/DhgbJkNGHgy", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "notes": "Founder, 2,544 followers, post about 7 h old with 19 replies. Email in the private list. Fit: REST API integration in Node.js, booking flows at Hopn. Gaps: no work with these rental systems; he asks for a company. Offer one system first as a small paid step. Offered to connect one system first.", "activity": [{"date": "Dec 29", "text": "Found by the daily scan"}, {"date": "Jan 1", "text": "Email sent with the Full Stack CV"}], "due": "2027-01-08"},
   {"id": "heptacodes-associate-software-engineer-2026-12-29", "company": "Heptacodes", "role": "Associate Software Engineer", "location": "Islamabad · on-site", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-29", "link": "https://www.linkedin.com/posts/hiring-softwareengineer-islamabadjobs-share-7543305096474988544-rC9Q/", "nextAction": "Wait for a reply; follow up on Jan 5 if none", "due": "2027-01-05", "notes": "Junior role: 6-12 months, fresh graduates welcome. Said upfront that I have more experience and asked about a mid-level opening. They wanted one thing I built: sent the Hopn app.", "activity": [{"date": "Dec 29", "text": "Email sent with the full stack CV"}]},
   {"id": "scispot-full-stack-developer-2026-12-28", "company": "Scispot", "role": "Full Stack Developer", "location": "Remote · anywhere", "source": "Company careers page", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.scispot.com/jobs/full-stack-developer", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "notes": "A stretch. Fit: React, Next.js, Node.js, MongoDB. Said upfront: no AWS Lambda, Elasticsearch, RabbitMQ or Java. Offered front-end or product work instead.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}, {"date": "Dec 28", "text": "Found by the daily scan"}], "due": "2027-01-06"},
   {"id": "shorynow-ai-full-stack-engineer-2026-12-28", "company": "ShoryNow HCM", "role": "AI Full Stack Engineer", "location": "Pakistan · on-site (office in Islamabad)", "source": "Google site:linkedin.com/jobs (past 24 h)", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.linkedin.com/jobs/view/4504743525/", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "notes": "HR software for Pakistan and the UAE. Fit: web, mobile and AI features. Sent to the general inbox for the job poster. Said upfront: no biometric devices, light Docker and CI/CD.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}, {"date": "Dec 28", "text": "Found by the daily Google scan"}], "due": "2027-01-06"},
@@ -169,19 +172,19 @@ const seededApplications: Application[] = [
   {"id": "wateen-senior-software-engineer-2026-12-21", "company": "Wateen Telecom", "role": "Senior Software Engineer (Node.js + .NET Core)", "location": "Lahore", "source": "Wateen careers portal", "stage": "Draft", "appliedOn": "2026-12-21", "link": "https://careers.wateen.com/jobs?q=Software", "nextAction": "You create a Wateen careers account and apply", "due": "2026-12-24", "notes": "3-5 yrs, backend: Node.js (Express/NestJS) + .NET Core APIs, SQL Server/PostgreSQL/MongoDB, Docker. Gap: no .NET. Posted 19 Aug, may be old.", "activity": [{"date": "Dec 21", "text": "Found on Wateen's portal"}]},
   {"id": "4xp-tech-web-developer-2026-11-30", "company": "4XP Tech", "role": "Web Developer (WordPress)", "location": "Lahore · interview on Zoom", "source": "Careers email", "stage": "Closed", "appliedOn": "2026-11-30", "link": "https://4xportal.com", "nextAction": "None: you chose not to follow up (21 Dec)", "due": "2026-12-21", "notes": "Shortlisted 2 Dec: first interview 3 Dec + a WordPress test (3-page site with Elementor/Divi/WPBakery, 3 h, screen recording). Not done or answered. Apology draft saved in Gmail Drafts. You have no WordPress experience yet.", "activity": [{"date": "Nov 30", "text": "Applied by email"}, {"date": "Dec 2", "text": "Interview invitation + WordPress test"}, {"date": "Dec 21", "text": "Apology draft saved (not sent)"}, {"date": "Dec 21", "text": "You decided to let it go; draft not sent"}]},
   {"id": "beyond-chatter-podcast-website-2026-12-21", "company": "Beyond Chatter (podcast, Isha Dalmia)", "role": "Freelance Website Developer (podcast site)", "location": "Remote · Freelance project", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/isha-dalmia-30b876281_websitedevelopment-freelancers-podcast-share-7540669775962685440-_N2H/", "nextAction": "If she replies: get pages/style, send plan + timeline (decide your project rate first)", "due": "2026-12-24", "notes": "111 comments, mostly agencies. Said honestly no podcast site yet; pitched episode pages, auto-import from the podcast feed, platform links, SEO (Lighthouse 82→100). Sent Media X live link + Hopn. Frontend CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
-  {"id": "hsj-solutions-full-stack-2026-12-21", "company": "HSJ Solutions", "role": "Full Stack Developer (MERN)", "location": "Johar Town, Lahore · On-site", "source": "LinkedIn post (Farah Ejaz) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/farah-ejaz_were-hiring-full-stack-developer-hsj-share-7540658090103345152-7abF/", "nextAction": "Wait for reply", "due": "2026-12-28", "notes": "Subject 'Application for Full Stack Developer'. 6+ months asked (entry-level pay likely). AWS basic stated. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
-  {"id": "metalogics-full-stack-ai-2026-12-21", "company": "MetaLogics", "role": "Full Stack Developer (AI Engineering)", "location": "Remote (Pakistan)", "source": "LinkedIn post (Remote Jobs page) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/hiring-full-stack-developer-ai-engineering-share-7540123110633721856-Dbce/", "nextAction": "Wait for reply", "due": "2026-12-28", "notes": "Post lists PKR 100,000/month (below your PKR 250,000 ask). Gaps stated: no production RAG/embeddings, limited AWS. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
-  {"id": "hawklogix-senior-mern-2026-12-21", "company": "Hawklogix", "role": "Senior MERN Stack Developer", "location": "Johar Town Phase 2, Lahore · On-site, 3 PM – 12 AM", "source": "LinkedIn post (Hiring Logs) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/hiring-mernstackdeveloper-dba-share-7539230164140843008-Ux6j/", "nextAction": "Wait for reply", "due": "2026-12-28", "notes": "3+ yrs, US healthcare IT. Gaps stated: no EHR/RCM/EDI, limited AWS/Azure and CI/CD. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
+  {"id": "hsj-solutions-full-stack-2026-12-21", "company": "HSJ Solutions", "role": "Full Stack Developer (MERN)", "location": "Johar Town, Lahore · On-site", "source": "LinkedIn post (Farah Ejaz) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/farah-ejaz_were-hiring-full-stack-developer-hsj-share-7540658090103345152-7abF/", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "Subject 'Application for Full Stack Developer'. 6+ months asked (entry-level pay likely). AWS basic stated. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
+  {"id": "metalogics-full-stack-ai-2026-12-21", "company": "MetaLogics", "role": "Full Stack Developer (AI Engineering)", "location": "Remote (Pakistan)", "source": "LinkedIn post (Remote Jobs page) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/hiring-full-stack-developer-ai-engineering-share-7540123110633721856-Dbce/", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "Post lists PKR 100,000/month (below your PKR 250,000 ask). Gaps stated: no production RAG/embeddings, limited AWS. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
+  {"id": "hawklogix-senior-mern-2026-12-21", "company": "Hawklogix", "role": "Senior MERN Stack Developer", "location": "Johar Town Phase 2, Lahore · On-site, 3 PM – 12 AM", "source": "LinkedIn post (Hiring Logs) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/hiring-mernstackdeveloper-dba-share-7539230164140843008-Ux6j/", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "3+ yrs, US healthcare IT. Gaps stated: no EHR/RCM/EDI, limited AWS/Azure and CI/CD. Full Stack CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
   {"id": "alsoug-mobile-developer-2026-12-21", "company": "Alsoug", "role": "Mid-Level to Senior Mobile Developer (Kotlin)", "location": "Not stated; asked remote or relocation with visa sponsorship", "source": "LinkedIn post (Nashwa Abdelah) → email", "stage": "Applied", "appliedOn": "2026-12-21", "link": "https://www.linkedin.com/posts/nashwa-abdelah-0589ba62_hiring-mobiledeveloper-kotlin-share-7540101177699508225-DIYz/", "nextAction": "Wait for reply", "due": "2026-12-28", "notes": "Subject 'Mobile Developer'. Kotlin required: told them honestly React Native, not Kotlin. Commenters doubt it's a real opening. React Native CV.", "activity": [{"date": "Dec 21", "text": "Emailed with CV"}]},
   {"id": "awareson-senior-frontend-2026-12-20", "company": "Awareson (recruiter, international product company)", "role": "Senior Frontend Engineer (React, TypeScript, AI)", "location": "100% remote · B2B 12-month contract", "source": "LinkedIn post (Ilona Wójcik) → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "Frontend CV. Pitched Claude Code daily, Lighthouse 82→100, repocards. Senior role; English C1 asked.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
   {"id": "lana-recruitment-react-next-rn-2026-12-20", "company": "Lana Recruitment (client undisclosed)", "role": "React / Next.js / React Native Engineer", "location": "Not stated", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "Asks 7+ yrs; told them honestly 3.5 yrs. Stack Next.js 16, Expo, RN, TanStack, Zod, Drizzle/Postgres. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
-  {"id": "dawnwire-frontend-2026-12-20", "company": "Dawnwire", "role": "Frontend Developer", "location": "Not stated", "source": "Threads post (atifstudiofficial) → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "HTML/CSS/JS, React/Next.js, Tailwind, Git. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
+  {"id": "dawnwire-frontend-2026-12-20", "company": "Dawnwire", "role": "Frontend Developer", "location": "Not stated", "source": "Threads post (atifstudiofficial) → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "HTML/CSS/JS, React/Next.js, Tailwind, Git. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
   {"id": "nxgen-senior-full-stack-2026-12-20", "company": "NXGen", "role": "Senior Full Stack Engineer (Node.js/Nest.js + React, AI)", "location": "Not stated; asked for remote", "source": "LinkedIn post (Tojan Faisal Izzat) → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "3+ yrs. Said NestJS is working knowledge, Express is main. Full Stack CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
-  {"id": "kamayi-dev-engineer-web-2026-12-20", "company": "Kamayi", "role": "Dev Engineer (Web), React & TypeScript", "location": "Remote · Full-time", "source": "LinkedIn post (Fatima Mahmood, invite pending) → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "4+ yrs asked; honest about 3.5 yrs and no Jest/RTL/Playwright yet. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
-  {"id": "serpup-junior-frontend-2026-12-20", "company": "SerpUp", "role": "Junior Frontend Developer", "location": "Remote, anywhere", "source": "LinkedIn company post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "React/Next.js/TS dashboard; 'show your work': sent Hopn, Boolmind, repocards, Lighthouse. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
-  {"id": "statusneo-full-stack-frontend-2026-12-20", "company": "StatusNeo", "role": "Full-Stack Engineer (Frontend Focus)", "location": "Tbilisi | Remote", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "AI chat UI, React/TS/Vite, TanStack, Zustand. Gaps stated: Radix, Playwright/Vitest. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
-  {"id": "premier-payfast-full-stack-2026-12-20", "company": "Premier PayFast", "role": "Full Stack Developer", "location": "Karachi", "source": "LinkedIn company post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "https://lnkd.in/dUHPQ4Mp", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "Fintech. Open to relocating to Karachi. Full Stack CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
-  {"id": "dynetiks-web-app-developer-2026-12-20", "company": "Dynetiks", "role": "Web Developer / App Developer", "location": "Lahore · On-site", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "6+ months asked. Sent Full Stack + React Native CVs.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
+  {"id": "kamayi-dev-engineer-web-2026-12-20", "company": "Kamayi", "role": "Dev Engineer (Web), React & TypeScript", "location": "Remote · Full-time", "source": "LinkedIn post (Fatima Mahmood, invite pending) → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "4+ yrs asked; honest about 3.5 yrs and no Jest/RTL/Playwright yet. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
+  {"id": "serpup-junior-frontend-2026-12-20", "company": "SerpUp", "role": "Junior Frontend Developer", "location": "Remote, anywhere", "source": "LinkedIn company post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "React/Next.js/TS dashboard; 'show your work': sent Hopn, Boolmind, repocards, Lighthouse. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
+  {"id": "statusneo-full-stack-frontend-2026-12-20", "company": "StatusNeo", "role": "Full-Stack Engineer (Frontend Focus)", "location": "Tbilisi | Remote", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "AI chat UI, React/TS/Vite, TanStack, Zustand. Gaps stated: Radix, Playwright/Vitest. Frontend CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
+  {"id": "premier-payfast-full-stack-2026-12-20", "company": "Premier PayFast", "role": "Full Stack Developer", "location": "Karachi", "source": "LinkedIn company post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "https://lnkd.in/dUHPQ4Mp", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "Fintech. Open to relocating to Karachi. Full Stack CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
+  {"id": "dynetiks-web-app-developer-2026-12-20", "company": "Dynetiks", "role": "Web Developer / App Developer", "location": "Lahore · On-site", "source": "LinkedIn post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "due": "2027-01-08", "notes": "6+ months asked. Sent Full Stack + React Native CVs.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}, {"date": "Jan 1", "text": "Follow-up email sent"}]},
   {"id": "riyadh-software-engineer-2026-12-20", "company": "Undisclosed company (via Atheer Abdullah)", "role": "Software Engineer", "location": "Riyadh, Saudi Arabia · On-site", "source": "LinkedIn post → email (subject 'Software Engineer')", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply; never pay any visa fee", "due": "2026-12-27", "notes": "Max 2 yrs asked; honest 3.5 yrs. Relocation only if they sponsor the visa. Full Stack CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
   {"id": "nepal-it-web-developer-2026-12-20", "company": "Undisclosed IT company (Nepal post)", "role": "Web Developer (React / Next.js)", "location": "Not stated; asked for remote", "source": "WhatsApp screenshot of a hiring post → email", "stage": "Applied", "appliedOn": "2026-12-20", "link": "", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "Deadline was 20 Dec 2026 (sent that day). Freshers to experienced. Full Stack CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
   {"id": "leira-lc565-web-developer-2026-12-20", "company": "Leira Consulting (recruiter)", "role": "LC565 Web Developer", "location": "Dubai, UAE · On-site", "source": "LinkedIn post → careers email with job code", "stage": "Applied", "appliedOn": "2026-12-20", "link": "https://www.leiraconsulting.com/jobs", "nextAction": "Wait for reply", "due": "2026-12-27", "notes": "3-5 yrs; WordPress/PHP preferred (gap stated). Relocation only with visa sponsorship. Full Stack CV.", "activity": [{"date": "Dec 20", "text": "Emailed with CV"}]},
@@ -1154,14 +1157,18 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · direct email",
     stage: "Applied",
     appliedOn: "2026-11-12",
-    nextAction: "Prepare for the trial task (React booking or guest-list screen)",
-    due: "2026-11-19",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     contact: "jahan@derbydigital.us",
     notes: "Emailed with the Software Engineer CV: Brokr bookings, Boolmind AI SaaS, Hopn apps, small-business client work, AI-assisted workflow (Claude Code, repocards).",
     activity: [
       {
         date: "Nov 12",
         text: "Application email sent with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -1673,14 +1680,18 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · direct email",
     stage: "Applied",
     appliedOn: "2026-11-13",
-    nextAction: "Wait for a reply from Riverhouse HR",
-    due: "2026-11-20",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     contact: "hr@riverhousetechnologies.com",
     notes: "AI product development and MVP studio. Emailed with the Software Engineer CV attached: React front ends of 2 production AI SaaS platforms, Node.js REST APIs and MongoDB data models at Boolmind, scheduled AI agents and LLM integration, Hopn React Native apps, Upwork Top Rated. 3.5 years against their 3–5. No bounce.",
     activity: [
       {
         date: "Nov 13",
         text: "Application email sent with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -1750,13 +1761,17 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · direct email (daily scan)",
     stage: "Applied",
     appliedOn: "2026-11-13",
-    nextAction: "Wait for a reply on remote eligibility",
-    due: "2026-11-20",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "CV tailored to Next.js + Supabase full-stack work: the Upwork resume-tailoring app (Next.js, TypeScript, Supabase) and the costing app (Next.js, Node.js, PostgreSQL), LenaDena, 2 production AI SaaS platforms. Framed 3.5 years as owning features from day one.",
     activity: [
       {
         date: "Nov 13",
         text: "Email sent with a CV tailored to the role"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -1769,14 +1784,18 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-13",
     link: "https://insideai.news/news/ai-in-business/gsma-innovation-fund-for-impactful-ai/15152/",
-    nextAction: "Wait for a reply; offered a 15-minute call this week",
-    due: "2026-11-20",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     contact: "hello@wondertree.co",
     notes: "Speculative email after their GSMA Innovation Fund for Impactful AI grant, which funds a mobile app for their AR therapy games. CV tailored to shipping React Native apps (Hopn: both stores in 4 months).",
     activity: [
       {
         date: "Nov 13",
         text: "Email sent with a CV tailored to the role"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -1789,14 +1808,18 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-13",
     link: "https://www.linkedin.com/company/icosynth/",
-    nextAction: "Wait for a reply on remote eligibility",
-    due: "2026-11-20",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     contact: "hireme@icosynth.com",
     notes: "CV tailored to full-stack + AI and automation: Boolmind AI SaaS front ends and Node APIs, scheduled AI agents, LLM integrations, n8n, repocards (about 2,400 npm downloads), Upwork Top Rated.",
     activity: [
       {
         date: "Nov 13",
         text: "Email sent with a CV tailored to the role"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2028,8 +2051,8 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-14",
     link: "https://trustedtrucks.com",
-    nextAction: "Wait for a reply; a LinkedIn DM to the poster would help (their jobs@ inbox is full)",
-    due: "2026-11-19",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "European freight network on Next.js. Frontend CV tailored to the role (dashboards, map tracking, frontend architecture, Lighthouse 82 to 100). Honest about 3.5 years for a senior role. Hours are 14:00–23:00 in Pakistan.",
     activity: [
       {
@@ -2043,6 +2066,10 @@ const seededApplications: Application[] = [
       {
         date: "Nov 14",
         text: "Resent to their support address with the same CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2054,13 +2081,17 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · email",
     stage: "Applied",
     appliedOn: "2026-11-14",
-    nextAction: "Wait for a reply",
-    due: "2026-11-21",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "React CV tailored to their list (Redux and Context API, REST and third-party integrations, responsive UI, debugging). The post asks for 6 years; the email says honestly that you have 3.5.",
     activity: [
       {
         date: "Nov 14",
         text: "Application emailed with a tailored CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2094,13 +2125,17 @@ const seededApplications: Application[] = [
     source: "Direct email",
     stage: "Applied",
     appliedOn: "2026-11-09",
-    nextAction: "Wait for a reply",
-    due: "2026-11-16",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Emailed on Nov 9. Logged on Nov 14 when the Vibe Coding post came up again.",
     activity: [
       {
         date: "Nov 9",
         text: "Application email sent"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2112,8 +2147,8 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · email",
     stage: "Applied",
     appliedOn: "2026-11-11",
-    nextAction: "Wait for a reply to the follow-up",
-    due: "2026-11-19",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "AI-first role (Cursor, Lovable, Bolt, Replit, prompt-based building). Applied on Nov 11; the same post was shared again on Nov 14, so no second application was sent.",
     activity: [
       {
@@ -2127,6 +2162,10 @@ const seededApplications: Application[] = [
       {
         date: "Nov 14",
         text: "Follow-up sent in the same thread (Claude 101 certificate, offer of a short practical test)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2166,13 +2205,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-15",
     link: "https://thirdmilelabs.com/careers",
-    nextAction: "Check for a bounce (their domain has no mail record); if it bounces, message them on LinkedIn",
-    due: "2026-11-18",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Software studio (AI automations, LLM apps, web and mobile). React Native CV tailored to the role, with links to the Hopn passenger and driver apps on both stores.",
     activity: [
       {
         date: "Nov 15",
         text: "Application emailed with a tailored CV and published-app links"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2184,13 +2227,17 @@ const seededApplications: Application[] = [
     source: "Job post · email",
     stage: "Applied",
     appliedOn: "2026-11-15",
-    nextAction: "Wait for a reply",
-    due: "2026-11-22",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Enterprise systems, AI agents and business automation. Full-stack CV tailored to the role (dashboards, Node.js APIs on PostgreSQL, scheduled AI agents, n8n and Python automation); portfolio links to GitHub, repocards and AI-Video-Maker.",
     activity: [
       {
         date: "Nov 15",
         text: "Application emailed with a tailored CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2202,13 +2249,17 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · email",
     stage: "Applied",
     appliedOn: "2026-11-16",
-    nextAction: "Wait for a reply",
-    due: "2026-11-23",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Stack match: Next.js, React Native, TypeScript, Node/Fastify, PostgreSQL, Supabase, Stripe. Tailored CV plus the Hopn store links. Honest that AWS servers, Nginx and PM2 are new.",
     activity: [
       {
         date: "Nov 16",
         text: "Application emailed with a tailored CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2276,13 +2327,17 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · email",
     stage: "Applied",
     appliedOn: "2026-11-17",
-    nextAction: "Wait for a reply",
-    due: "2026-11-24",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Business review platform; audit and extend a React, Next.js and TypeScript codebase (TanStack Query, Zod, Radix, Tailwind). Asked 4+ years; honest about 3.5, no Radix yet and light automated testing.",
     activity: [
       {
         date: "Nov 17",
         text: "Application emailed with a tailored CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2294,13 +2349,17 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · email",
     stage: "Applied",
     appliedOn: "2026-11-17",
-    nextAction: "Wait for a reply; if they answer, ask about pages and design before quoting",
-    due: "2026-11-24",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Gaming influencer marketing agency wants a simple, clean website. Sent the Lighthouse 82 to 100 example, Hopn apps, repocards, GitHub and the CV; offered an approach and timeline once they share the pages.",
     activity: [
       {
         date: "Nov 17",
         text: "Interest emailed with examples of work"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2412,8 +2471,8 @@ const seededApplications: Application[] = [
     source: "LinkedIn post · email",
     stage: "Applied",
     appliedOn: "2026-11-17",
-    nextAction: "Wait for a reply",
-    due: "2026-11-24",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Internship; email says honestly you have 3.5 years and asks to be considered for their Frontend Developer (3–6 yrs) role too. You applied for Frontend Developer at Aurix in April 2026 (no reply). CV named for the role.",
     activity: [
       {
@@ -2423,6 +2482,10 @@ const seededApplications: Application[] = [
       {
         date: "Nov 17",
         text: "Applied for the AI Full-Stack Development Intern role by email"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2434,13 +2497,17 @@ const seededApplications: Application[] = [
     source: "LinkedIn job ad · email",
     stage: "Applied",
     appliedOn: "2026-11-17",
-    nextAction: "Wait for a reply",
-    due: "2026-11-24",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "React, Next.js, Node.js, TypeScript, Tailwind; global projects. Frontend CV named for the role. Sent the same morning as the intern application, which it mentions.",
     activity: [
       {
         date: "Nov 17",
         text: "Application emailed to the address in the job ad"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2453,8 +2520,8 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-17",
     link: "https://xevensolutions.com/careers",
-    nextAction: "Wait for a reply; message their HR on LinkedIn too",
-    due: "2026-11-24",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "AI company (Taqwi AI, OmniReacher). You reached their final interview for a Next.js role in April 2025; the email mentions it and what you have done since. Frontend CV named for the role.",
     activity: [
       {
@@ -2464,6 +2531,10 @@ const seededApplications: Application[] = [
       {
         date: "Nov 17",
         text: "Applied by email to HR for Frontend Engineer (React)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2545,13 +2616,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/e2e/jobs/E1pts33-founding-engineer",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Spring 2026; remote incl. Warsaw, no US visa needed. Emailed the founders (Szymon Rybczak (CEO), Oskar Kwaśniewski (CTO)) with a Founding Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2564,13 +2639,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.metal.so/careers-metal",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Seed $4.5M Sep 2026; Lahore office. Emailed the founders (Usman Gul (founder)) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2602,13 +2681,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/mochatrade",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Spring 2026 + seed $5.5M. Emailed the founders (Utkarsh Sinha, Parth Maheshwari) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2621,13 +2704,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/stoa/jobs/mWhPwXI-member-of-technical-staff",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; remote in US time zones; Python/SQL gap stated. Emailed the founders (Berat Celik, Kaan Yigit) with a Member of Technical Staff CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2640,13 +2727,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/databuddy",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; fully remote. Emailed the founders (Issa Nassar) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2659,13 +2750,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/truemile",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI trucking. Emailed the founders (Harpreet Dhaliwal) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2697,13 +2792,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/quippy",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI social-skills app. Emailed the founders (Jonathan Li) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2716,13 +2815,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/imperfect",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Spring 2026; AI training coach app. Emailed the founders (Matin Tamizi) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2735,13 +2838,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/kebra",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; field technicians. Emailed the founders (Luca Hadife, Mohamed Hosny) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2754,13 +2861,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/fleety",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI dispatcher. Emailed the founders (Ben Zhou) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2792,13 +2903,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://joinsnag.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Seed $4M Oct 2026; sublet marketplace. Emailed the founders (Selin Sonmez, Niko Georgantas) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2811,13 +2926,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://bilt.me",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed $700K Sep 2026; AI app builder. Emailed the founders (Uku Joost Annus) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2830,13 +2949,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://multipolitan.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed $2M Nov 2026; consumer app. Emailed the founders (Nirbhay Handa) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2849,13 +2972,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/wondering",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; AI micro-lessons app. Emailed the founders (Cheng-Wei Hu, Angelica Kosasih) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2868,13 +2995,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/trepo",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; agentic grocery app. Emailed the founders (Matt Taylor) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2887,13 +3018,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/peer",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; AI freight brokerage. Emailed the founders (Aaron Zhang, Felix Peng) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2906,13 +3041,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/arbital",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; social trading app. Emailed the founders (Karon Pangestu) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2925,13 +3064,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/yam",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI game app. Emailed the founders (Shan Zhong, Yu Qin) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2944,13 +3087,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/cyclon",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; agent phone. Emailed the founders (Adam Zinebi, Thomas Kiefer) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -2963,13 +3110,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/deep-interactions",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Spring 2026; multiplayer AI app builder. Emailed the founders (Sruthi Viswanathan) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3020,13 +3171,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/aucert",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; agents that test mobile apps. Emailed the founders (Vivek Soneja, Rajesh Kumar) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3039,13 +3194,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/simulithic",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI app testing. Emailed the founders (Ryan Ning) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3058,13 +3217,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/pairio",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Spring 2026; AI app for factory technicians. Emailed the founders (Tim Zinkl) with a React Native Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3077,13 +3240,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://bloomnetwork.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Seed $3.6M Oct 2026; supply-chain marketplace. Emailed the founders (Justin Kosmides) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3096,13 +3263,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/ekho-labs",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; freight world model. Emailed the founders (Alina Park) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3115,13 +3286,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/opera",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; logistics optimisation. Emailed the founders (Hindy Rossignol, Bernardo Chalita) with a Full-Stack Engineer CV and the Hopn links.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3134,13 +3309,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://serpapi.com/careers/junior-fullstack-engineer",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Ruby/Rails, MongoDB, JavaScript; scraping and browser tech are a plus (his Crawlee/Playwright scraper). Said plainly: no Ruby in production. USD 80-100K + profit share.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email with the Fullstack Engineer CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3153,13 +3332,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.linkedin.com/jobs/view/4487248726",
-    nextAction: "Wait for a reply; follow up Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC fintech. RN preferred, AI-assisted coding central. Stated 3.5 yrs vs 5+, Node vs Python/.NET.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email with the Software Engineer CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3191,13 +3374,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.linkedin.com/jobs/view/4490872040",
-    nextAction: "Wait for a practical test invite",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Gave 3 live projects (Hopn x2, repocards) and an AI-process note. No Shopify/WordPress.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3210,13 +3397,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://jobs.smartrecruiters.com/PanaceaLogics/743999766171787-react-native-developer-remote",
-    nextAction: "Wait for a reply; follow up Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Remote part-time, 2 yrs RN. Gaps stated: native modules, automated tests.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3229,13 +3420,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.hrpostingpartner.com/classified-jobs/multiple-positions-2804",
-    nextAction: "Wait for a reply; follow up Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "5+ yrs asked; stated 3.5 and offered mid-level.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the hiring contact"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3359,13 +3554,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.linkedin.com/search/results/content/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Gave PKR 250,000 expected and immediate start, as the post asked. 4+ yrs asked.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email from the hiring post"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3378,13 +3577,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.linkedin.com/search/results/content/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "3+ yrs, LLM/AI APIs, Next.js.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email from the hiring post"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3424,13 +3627,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.linkedin.com/search/results/content/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Next/React/TS/Node/Supabase.",
     activity: [
       {
         date: "Nov 18",
         text: "Applied by email from the hiring post"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3443,13 +3650,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://teamdrs.ai/careers/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI consumer app studio, Türkiye; careers page asks mobile engineers to email. Emailed Osman Elsoz with a Mobile-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3462,13 +3673,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://vucar.vn",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-Series A Nov 2026; AI-priced used-car auctions, Vietnam. Emailed Jake Long Vu with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3481,13 +3696,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://salehli.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "$100K Oct 2026; home-maintenance marketplace, Syria. Emailed AbdulRhman Arnaout with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3500,13 +3719,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://tryorbits.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI household manager app. Emailed Nomaan Ahmed, Erik Tillberg with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3538,13 +3761,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://reelful.app",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI video editing agent (AI-Video-Maker hook). Emailed Kate Deyneka with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3557,13 +3784,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://getnexor.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; revenue agents over messaging. Emailed Ian Lee with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3576,13 +3807,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://keepconverting.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed $2M Sep 2026; AI personalised web stores. Emailed Mohammad El Mougi, Manuel Prinz with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3595,13 +3830,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://ghanem.sa",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed ext. Oct 2026; fractional real-estate app, KSA. Emailed Saleh Al-Ghamdi, Amr Essam with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3614,13 +3853,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://autobia.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Series A $12M Oct 2026; B2B auto-parts marketplace, KSA. Emailed Emad Daghreri, Ahmed Alawfi with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3633,13 +3876,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://trybounty.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; marketplace to hire AI agents. Emailed Aashna Doshi with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3652,13 +3899,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://cartsy.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; shoppable content + AI shopping agent. Emailed Alain Michel, Raul Dagir with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3671,13 +3922,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://rumbo-ai.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI quoting for freight forwarders. Emailed Guido Haissiner with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3690,13 +3945,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://nimbleops.io",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI OS for freight forwarding. Emailed Dhruv Dabriwal (CTO) with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3709,13 +3968,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://heymirai.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; explore any address as a simulation. Emailed Caleb Lo, Andrew Shum with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3747,13 +4010,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://mawsool.co",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed Nov 2026; AI sales intelligence, Riyadh. Emailed Osama Abdelhadi, Oday Ali with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3766,13 +4033,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://lazyweb.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI growth platform. Emailed Ali Abouelatta with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3785,13 +4056,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://usealia.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI agents coordinating teams. Emailed Livia Kuga, Thomas Filshill with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3804,13 +4079,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://hunar.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Series A Oct 2026; AI agents for frontline hiring, India. Emailed Krishna Khandelwal, Shantanu Bhattacharyya with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3823,13 +4102,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://vrtx.sa",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed $3.6M Oct 2026; embedded finance, KSA. Emailed Mishal Bin Slimah, Omar Shaaban with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3861,13 +4144,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://khaime.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed $500K Nov 2026; stores + WhatsApp AI agent (support inbox, asked to forward). Emailed Gabriel Olokunwolu with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3880,13 +4167,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://popcornstudio.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed $1M Oct 2026; AI film/video (AI-Video-Maker hook; support inbox). Emailed Shady Essam, Mohamed Hedar with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3899,13 +4190,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://onto.travel",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Pre-seed $1M Oct 2026; hotel price-drop refunds (support inbox). Emailed Jagdeep Singh, Shubham Goyal with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3918,13 +4213,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://jobs.smartrecruiters.com/SoftpersInteractive/744000144465889-software-engineer-level-ii",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Matching role (React/Next/Node); AI agents and automation company. Emailed HR with a Software-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3937,13 +4236,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.contour-software.com/careers/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Role needs .NET/C#: gap stated; Constellation Software centre. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -3956,13 +4259,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://vaivaltech.com/career",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Listing may be stale; asked for any upcoming front-end role. Emailed HR with a Front-End-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4036,13 +4343,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://clustox.com/contact-us/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "AI-first engineering company. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4055,13 +4366,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://invozone.com/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Software dev + staff augmentation. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4074,13 +4389,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://nextbridge.com/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Software, AI, embedded. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4112,13 +4431,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://tekhqs.com/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "California AI/ERP/Web3 firm, Lahore office. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4131,13 +4454,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://tenx.ai/career",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Enterprise AI solutions. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4169,13 +4496,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://devbunch.com/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Custom software. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4188,13 +4519,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://pixarsart.com/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Custom software, AI, web and mobile. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4207,13 +4542,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.cubix.co/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Mobile apps and games, 1,300+ products. Emailed HR with a React-Native-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4226,13 +4565,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.arpatech.com/careers/",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Software, cloud, infosec. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4245,13 +4588,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://nayapay.com/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Fintech wallet; said RN not native Swift. Emailed HR with a React-Native-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4283,13 +4630,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://qordata.com/careers",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "AI compliance SaaS. Emailed HR with a Full-Stack-Developer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed HR with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4321,13 +4672,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/vexo",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI bracelet + companion app. Emailed Haris Malik, Farqaleet Kiani with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4359,13 +4714,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/vouchwealth",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI wealth app, India. Emailed Arnav Ghatiwala with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4394,16 +4753,19 @@ const seededApplications: Application[] = [
     role: "React Native Engineer (cold)",
     location: "Remote",
     source: "Founder email (YC / speedrun / Techstars)",
-    stage: "Applied",
+    stage: "Rejected",
     appliedOn: "2026-11-18",
     link: "https://tasteit.me",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Closed: not adding team members right now",
     notes: "Techstars Fall 2026; food social app, Tbilisi. Emailed Giorgi Urushadze, Anano Aspanidze with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "They replied: not hiring right now"
       }
     ]
   },
@@ -4416,13 +4778,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/illume-labs",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; AI health texts. Emailed Pari Latawa, Frank Lee with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4435,13 +4801,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/zaplar",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; AI hotel system, Stockholm. Emailed Douglas Solberg, Jon Milles with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4454,13 +4824,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/kairos-health",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI dental front desk. Emailed Tanush Chintala and team with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4473,13 +4847,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/atlia",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; AI short-term-rental management. Emailed Edmond Niu with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4492,13 +4870,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/lumeria",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; skin scanner app. Emailed Maryanne Alhallak, Anthea Guo with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4511,13 +4893,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://venehealth.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI patient advocate. Emailed Sujal Dhakal, Nik Nandi with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4530,13 +4916,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://tryrollup.com",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; user-context SDK (RN SDK pitch). Emailed Jennifer Yim, Nora Xiao with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4568,13 +4958,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://alven.ai",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "a16z speedrun SR007; AI property manager. Emailed Julio-Cezar Scerbina, Christian Brown with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4587,13 +4981,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/tash",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; trading-card investing app. Emailed John Ohannesian, Nathan Borshell with a React-Native-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4606,13 +5004,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/cova",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; paid family caregiving. Emailed Jordan Ibe, Ansh Tandon with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4625,13 +5027,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/grocalo",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; AI creator content (AI-Video-Maker hook). Emailed David Hwang, Alex Yee with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4644,13 +5050,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/vyra",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI content agent (AI-Video-Maker hook). Emailed Caleb Pong (CTO) with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4663,13 +5073,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/axelrod",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; autonomous hotel office. Emailed Adrian Stoica, Saman Sayahpour with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4682,13 +5096,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/palisade",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Summer 2026; AI sales agent for marketplaces. Emailed Jonathan Salama with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4701,13 +5119,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-18",
     link: "https://www.ycombinator.com/companies/theo",
-    nextAction: "Wait for a reply; follow up once on Nov 25",
-    due: "2026-11-25",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "YC Fall 2026; AI website builder for small businesses. Emailed Miles Pines with a Full-Stack-Engineer CV.",
     activity: [
       {
         date: "Nov 18",
         text: "Emailed the founders with CV"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4834,13 +5256,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-20",
     link: "https://www.socialchamp.com/careers/",
-    nextAction: "Wait for a reply; follow up 27 Nov if quiet",
-    due: "2026-11-27",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Social-media scheduling SaaS. Emailed careers inbox with subject 'Mobile Application Developer' (as the page asks) and the Mobile Application Developer CV. Said open to relocating to Karachi or remote.",
     activity: [
       {
         date: "Nov 20",
         text: "Emailed CV 01:13 PKT (no bounce)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4853,13 +5279,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-20",
     link: "https://fiveriverstech.zohorecruit.com/jobs/Careers",
-    nextAction: "Wait for a reply; follow up 27 Nov if quiet",
-    due: "2026-11-27",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Post asks 1–2 yrs (he has 3.5). Emailed jobs inbox with the Software Engineer MERN CV; mentioned their agentic/generative AI practice.",
     activity: [
       {
         date: "Nov 20",
         text: "Emailed CV 01:39 PKT (no bounce)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4872,13 +5302,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-20",
     link: "https://kwanso.com",
-    nextAction: "Wait for a reply; follow up 27 Nov if quiet",
-    due: "2026-11-27",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Their Lever board was 404, so emailed the general inbox naming the role. Gaps stated: no Angular/GraphQL in production, Docker day-to-day only.",
     activity: [
       {
         date: "Nov 20",
         text: "Emailed CV 01:39 PKT (no bounce)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -4891,13 +5325,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-20",
     link: "https://transcure.net/",
-    nextAction: "Wait for a reply; follow up 27 Nov if quiet",
-    due: "2026-11-27",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "US medical billing/RCM with AI agents; screens for clinicians to review AI-generated notes. Post is a junior band: asked to be considered for mid-level too. Gap stated: no Vitest/Testing Library in production.",
     activity: [
       {
         date: "Nov 20",
         text: "Emailed CV 01:39 PKT (no bounce)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -5043,13 +5481,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-20",
     link: "https://www.linkedin.com/search/results/content/?keywords=think%20digitally%20react%20native",
-    nextAction: "Wait for a reply; follow up 27 Nov if quiet",
-    due: "2026-11-27",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "1–2 yrs RN, React Navigation, store publishing. Software Engineer (React Native) CV + Hopn store links. Open to relocating to Karachi.",
     activity: [
       {
         date: "Nov 20",
         text: "Emailed CV ~07:10 PKT (no bounce)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -5062,13 +5504,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-20",
     link: "https://www.linkedin.com/search/results/content/?keywords=dakar%20software%20react%20native",
-    nextAction: "Wait for a reply; follow up 27 Nov if quiet",
-    due: "2026-11-27",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "Asks 4+ yrs RN, native modules, performance tuning. Honest: RN in production since Mar 2026; asked to be considered for this or a mid-level role. Open to relocating to Karachi.",
     activity: [
       {
         date: "Nov 20",
         text: "Emailed CV ~07:10 PKT (no bounce)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -5081,13 +5527,17 @@ const seededApplications: Application[] = [
     stage: "Applied",
     appliedOn: "2026-11-20",
     link: "https://paypeople.pk/careers",
-    nextAction: "Wait for a reply; follow up 27 Nov if quiet",
-    due: "2026-11-27",
+    nextAction: "Wait for a reply; follow up on Jan 8 if none",
+    due: "2027-01-08",
     notes: "HR/payroll SaaS (850+ organisations, 200K+ workforce monthly). Subject format 'Application: Engineering'. AI Engineer CV; asked to be considered at mid level too.",
     activity: [
       {
         date: "Nov 20",
         text: "Emailed CV ~07:20 PKT (no bounce)"
+      },
+      {
+        date: "Jan 1",
+        text: "Follow-up email sent"
       }
     ]
   },
@@ -5219,7 +5669,6 @@ const seededApplications: Application[] = [
       }
     ]
   },
-  {"id": "immersive-infotech-frontend-react-2026-12-22", "company": "Immersive Infotech", "role": "Frontend Developer (React)", "location": "Remote · check if India-only", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-22", "link": "https://freehire.me/jobs/frontend-developer-react-immersive-infotech-rlaookui", "nextAction": "Apply today by email (address in the private daily file); ask first if Pakistan is open", "notes": "3+ yrs. Fits: React, Redux/Context, REST APIs, performance; Next.js, Tailwind, TypeScript and Node are pluses. Red flag: an earlier post from this company (Nov) asked for Indian employment papers, so it may be India-only. Original post 17 Dec, listed 20 Dec.", "activity": [{"date": "Dec 22", "text": "Found by the daily freehire scan"}]},
   {"id": "ayhollywood-camp-website-2026-12-22", "company": "Hollywood (dance camp)", "role": "Freelance website redesign", "location": "Remote · Freelance", "source": "Threads (@ayhollywood)", "stage": "Draft", "appliedOn": "2026-12-22", "link": "https://www.threads.com/@ayhollywood/post/DhOSR4IG7C5", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "44.1K followers, not verified. Wants an affordable redo of a dance-camp website and has all the pictures; still answering replies and asking for rates. Fits: fast visual Next.js site. Red flags: 142 replies, low budget. Decide your project rate first.", "activity": [{"date": "Dec 22", "text": "Found by the daily Threads scan"}]},
   {"id": "hygienepass-website-redesign-2026-12-22", "company": "Hygiene Pass (UK)", "role": "Freelance website redesign", "location": "Remote · Freelance", "source": "Threads (@adityarbs02)", "stage": "Draft", "appliedOn": "2026-12-22", "link": "https://www.threads.com/@adityarbs02/post/DhLG8vhEzGD", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "Weak lead: 71 followers, stated budget USD 1,200 (another post says USD 1,000), 119 replies, and the site is an empty new WordPress install. Ask for a deposit before any work.", "activity": [{"date": "Dec 22", "text": "Found by the daily Threads scan"}]},
   {"id": "joquin-p-website-2026-12-22", "company": "Joquin Paskel (individual)", "role": "Freelance website (scope not stated)", "location": "Remote · Freelance", "source": "Threads (@joquin_p)", "stage": "Draft", "appliedOn": "2026-12-22", "link": "https://www.threads.com/@joquin_p/post/DhN7SbMlj6B", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "Weak lead: 60 followers, no scope or budget, seems to be a small charity effort and may be unpaid. 88 replies.", "activity": [{"date": "Dec 22", "text": "Found by the daily Threads scan"}]},
@@ -5228,22 +5677,22 @@ const seededApplications: Application[] = [
   {"id": "james-jernigan-websites-2026-12-23", "company": "James Jernigan", "role": "Freelance personal-brand websites", "location": "Remote · Freelance", "source": "Threads (@james__jernigan)", "stage": "Draft", "appliedOn": "2026-12-23", "link": "https://www.threads.com/@james__jernigan/post/DhQzFpPpJQE", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "1,508 followers, no badge. Under USD 2,000 per site, possibly several. 63 replies; may be a poll more than a brief. Fit: fast Next.js sites. Gap: no personal-brand site to show.", "activity": [{"date": "Dec 23", "text": "Found by the daily Threads scan"}]},
   {"id": "cheyenne-cleaning-website-2026-12-23", "company": "Cheyenne (commercial cleaning business)", "role": "Freelance business website", "location": "Remote · Freelance", "source": "Threads (@a.work._of.art_)", "stage": "Draft", "appliedOn": "2026-12-23", "link": "https://www.threads.com/@a.work._of.art_/post/DhRV5JMo9I-", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "2,049 followers, no badge. No budget given, 117 replies. Fit: simple site with a quote form.", "activity": [{"date": "Dec 23", "text": "Found by the daily Threads scan"}]},
   {"id": "kimberly-armstrong-website-2026-12-23", "company": "Kimberly Armstrong (small business)", "role": "Freelance website help (scope not stated)", "location": "Remote · Freelance", "source": "Threads (@kkbykim)", "stage": "Draft", "appliedOn": "2026-12-23", "link": "https://www.threads.com/@kkbykim/post/DhRhToNFCBV", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "Weak lead: 185 followers, no details or budget, 74 replies. The site may be on Wix or WordPress.", "activity": [{"date": "Dec 23", "text": "Found by the daily Threads scan"}]},
-  {"id": "digital-forms-react-native-mid-2026-12-24", "company": "Digital Forms", "role": "React Native Developer (Mid)", "location": "Remote · B2B contract · Poland-based company: ask about Pakistan", "source": "Company careers page (found through Threads)", "stage": "Draft", "appliedOn": "2026-12-24", "link": "https://digitalforms.recruitee.com/o/react-native-developer-mid", "nextAction": "Apply today by the form on their page", "notes": "Posted 22 Dec. Asks 2+ years of commercial React Native, TypeScript, REST APIs and daily use of AI tools. Fit: Hopn apps live on both stores, Claude Code every day. Gaps: automated testing; check your commercial React Native time against the 2+ years. The jobs are for upcoming projects.", "activity": [{"date": "Dec 24", "text": "Found by the daily scan (company careers page)"}]},
-  {"id": "digital-forms-frontend-mid-2026-12-24", "company": "Digital Forms", "role": "Frontend Developer (Mid)", "location": "Remote · B2B contract · Poland-based company: ask about Pakistan", "source": "Company careers page (found through Threads)", "stage": "Draft", "appliedOn": "2026-12-24", "link": "https://digitalforms.recruitee.com/o/frontend-developer-mid", "nextAction": "Apply today by the form on their page", "notes": "Posted 22 Dec. Asks 2+ years of frontend work, React and TypeScript, REST APIs, daily use of AI tools. Fit: 2 AI SaaS front ends in production, Figma to code. Gap: automated testing basics. A Fullstack Developer (Mid) job is open too.", "activity": [{"date": "Dec 24", "text": "Found by the daily scan (company careers page)"}]},
+  {"id": "digital-forms-react-native-mid-2026-12-24", "company": "Digital Forms", "role": "React Native Developer (Mid)", "location": "Remote · B2B contract · Poland-based company: ask about Pakistan", "source": "Company careers page (found through Threads)", "stage": "Draft", "appliedOn": "2026-12-24", "link": "https://digitalforms.recruitee.com/o/react-native-developer-mid", "nextAction": "Yours to do: the form has a CAPTCHA and asks about a Polish business", "notes": "Posted 22 Dec. Asks 2+ years of commercial React Native, TypeScript, REST APIs and daily use of AI tools. Fit: Hopn apps live on both stores, Claude Code every day. Gaps: automated testing; check your commercial React Native time against the 2+ years. The jobs are for upcoming projects.", "activity": [{"date": "Dec 24", "text": "Found by the daily scan (company careers page)"}, {"date": "Jan 1", "text": "Checked the form: CAPTCHA, so not sent"}]},
+  {"id": "digital-forms-frontend-mid-2026-12-24", "company": "Digital Forms", "role": "Frontend Developer (Mid)", "location": "Remote · B2B contract · Poland-based company: ask about Pakistan", "source": "Company careers page (found through Threads)", "stage": "Draft", "appliedOn": "2026-12-24", "link": "https://digitalforms.recruitee.com/o/frontend-developer-mid", "nextAction": "Yours to do: the form has a CAPTCHA and asks about a Polish business", "notes": "Posted 22 Dec. Asks 2+ years of frontend work, React and TypeScript, REST APIs, daily use of AI tools. Fit: 2 AI SaaS front ends in production, Figma to code. Gap: automated testing basics. A Fullstack Developer (Mid) job is open too.", "activity": [{"date": "Dec 24", "text": "Found by the daily scan (company careers page)"}, {"date": "Jan 1", "text": "Checked the form: CAPTCHA, so not sent"}]},
   {"id": "lapis-full-stack-engineer-2026-12-24", "company": "Lapis (listed as \"by AUS\")", "role": "Full Stack Engineer", "location": "Remote · Pakistan · night shift (about 9 PM to 9 AM PKT)", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-24", "link": "https://freehire.me/jobs/full-stack-engineer-by-aus-eleydu3m", "nextAction": "Decide on the night shift first, then apply by the link and answer the screening questions", "notes": "Posted 24 Dec. Fit: Next.js, React 19, TypeScript, Supabase/Postgres, daily AI coding tools. Gaps: they require a production e-commerce checkout and hands-on payment webhooks. Red flags: sells \"research-supply products\" (ask what these are); sole developer on call; 60 to 90 day trial. The apply link opened a job board home page at scan, so search for the title there.", "activity": [{"date": "Dec 24", "text": "Found by the daily freehire scan"}]},
   {"id": "einora-website-2026-12-24", "company": "EINORA (Abel Peter Fenix)", "role": "Freelance web developer", "location": "Remote · Freelance", "source": "Threads (@abelpeterfenix)", "stage": "Draft", "appliedOn": "2026-12-24", "link": "https://www.threads.com/@abelpeterfenix/post/DhUTrORoOp6", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "154 followers, Dallas, no badge seen. AI tutor in development; stated budget USD 10,000, 94 replies in 3 hours. Fit: your AI SaaS front ends. Not clear if it is the website or the app: ask first, and ask for a deposit.", "activity": [{"date": "Dec 24", "text": "Found by the daily Threads scan"}]},
   {"id": "yogamani-law-firm-website-2026-12-24", "company": "Yogamani Marappan (law firm website)", "role": "Freelance law firm website", "location": "Remote · Freelance", "source": "Threads (@yogamani98)", "stage": "Draft", "appliedOn": "2026-12-24", "link": "https://www.threads.com/@yogamani98/post/DhUsNxTn5J7", "nextAction": "Apply by email/link, or DM (he or Claude in a live session sends DMs; the scan never does)", "notes": "Weak lead: 116 followers, no budget, 29 replies in about an hour. Fit: fast Next.js business site. DM with a portfolio.", "activity": [{"date": "Dec 24", "text": "Found by the daily Threads scan"}]},
   {"id": "augment-lab-frontend-2026-12-26", "company": "Augment Lab", "role": "Frontend Engineer", "location": "Remote · Pakistan", "source": "Company careers page (found through freehire)", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.augmentlab.co/careers/frontend-engineer", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "due": "2027-01-06", "notes": "Asks 3+ years of modern JavaScript, React and CSS. Frontend CV sent. Their steps: first conversation, a look at your work or a short exercise, then a decision. Prepare one real accessibility example for the interview. Pay not stated.", "activity": [{"date": "Dec 26", "text": "Found by the daily scan (company careers page)"}, {"date": "Dec 30", "text": "Form submitted with the Frontend CV; confirmation email received"}]},
-  {"id": "augment-lab-mobile-2026-12-26", "company": "Augment Lab", "role": "Mobile App Developer", "location": "Islamabad · Full-time", "source": "Company careers page (found through freehire)", "stage": "Draft", "appliedOn": "2026-12-26", "link": "https://www.augmentlab.co/careers/mobile-app-developer", "nextAction": "Second choice after their remote Frontend role: mention both in one application", "notes": "Asks 3+ years in React Native, Flutter, Swift or Kotlin and apps shipped to the stores. Fit: Hopn's two apps are live on both stores. Gap: under a year of React Native store releases. Needs a move to Islamabad.", "activity": [{"date": "Dec 26", "text": "Found by the daily scan (company careers page)"}]},
+  {"id": "augment-lab-mobile-2026-12-26", "company": "Augment Lab", "role": "Mobile App Developer", "location": "Islamabad · Full-time", "source": "Company careers page (found through freehire)", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://www.augmentlab.co/careers/mobile-app-developer", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "notes": "Asks 3+ years in React Native, Flutter, Swift or Kotlin and apps shipped to the stores. Fit: Hopn's two apps are live on both stores. Gap: under a year of React Native store releases. Needs a move to Islamabad. The note mentions the Frontend application from Dec 30.", "activity": [{"date": "Dec 26", "text": "Found by the daily scan (company careers page)"}, {"date": "Jan 1", "text": "Applied on their form with the React Native CV"}], "due": "2027-01-08"},
   {"id": "penaxis-full-stack-2026-12-26", "company": "Penaxis", "role": "Full-Stack Software Engineer", "location": "DHA Rahbar, Lahore · On-site", "source": "freehire (company hiring systems)", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.penaxis.com/careers/full-stack-software-engineer", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "notes": "Good front-end and AI fit. Said upfront: Python only in a personal project, light Docker and server work. Backup if it bounces: the form on their site.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}, {"date": "Dec 26", "text": "Found by the daily freehire scan"}], "due": "2027-01-06"},
   {"id": "flatgigs-full-stack-agentic-ai-2026-12-26", "company": "Flatgigs", "role": "Full-Stack Engineer - Agentic AI", "location": "Lahore · On-site", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-26", "link": "https://apply.workable.com/flatgigs/j/EAD583BE6A/", "nextAction": "Apply by the form (about 13 questions, in your own words)", "notes": "Open since 30 Nov and listed again on 25 Dec. Asks 2-4 years full stack and 1+ year building with AI agents. Fit: Next.js, React, TypeScript, Node, scheduled AI agents, Claude Code, repocards. Gaps: RAG, vector databases, Docker. You applied for their Frontend Engineer roles in January 2026.", "activity": [{"date": "Dec 26", "text": "Found by the daily freehire scan; it was on the apply-yourself list since November"}]},
   {"id": "ab-ark-full-stack-2026-12-26", "company": "AB Ark", "role": "Full Stack Developer", "location": "Johar Town, Lahore · On-site", "source": "freehire (company hiring systems)", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://www.abark.tech/careers/full-stack-developer", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "notes": "Asks 1-2 years with a modern JavaScript framework, Node.js, Python or PHP, and a database. Fit: React, Node.js, MongoDB, PostgreSQL. You are above the level, so pay may be low. Ask about working hours.", "activity": [{"date": "Dec 30", "text": "Applied through the form on their page"}, {"date": "Dec 26", "text": "Found by the daily freehire scan"}], "due": "2027-01-06"},
   {"id": "opt-link-hub-mern-2026-12-26", "company": "OPT Link Hub", "role": "MERN Stack Developer", "location": "Bahria Town, Lahore · On-site, 2-10 PM", "source": "freehire (company hiring systems)", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://freehire.me/jobs/mern-stack-developer-opt-link-hub-zknem4ut", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "notes": "Exact stack, but aimed at juniors. Asked about a mid-level seat and the pay range.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}, {"date": "Dec 26", "text": "Found by the daily freehire scan"}], "due": "2027-01-06"},
   {"id": "threads-parrywtf-frontend-2026-12-26", "company": "@parrywtf (company not named)", "role": "Frontend Developer", "location": "Remote · or Bangalore", "source": "Threads (@parrywtf)", "stage": "Draft", "appliedOn": "2026-12-26", "link": "https://www.threads.com/@parrywtf/post/DhY3aUmmUNM", "nextAction": "DM on Threads: ask for the product link, the pay and whether remote includes Pakistan", "notes": "React and Next.js for a learning product, shipped daily, fast on cheap phones, daily use of AI tools. Fit: a client site from Lighthouse 82 to 100. Weak points: small account, no company name, no pay given.", "activity": [{"date": "Dec 26", "text": "Found by the daily Threads scan"}]},
-  {"id": "funavry-software-engineer-mern-2026-12-27", "company": "Funavry Technologies", "role": "Software Engineer (MERN)", "location": "Lahore · DHA Phase 8 · Contract", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-27", "link": "https://freehire.me/jobs/full-stack-engineer-own-features-from-idea-to-launch-funavry-dkxnl6gv", "nextAction": "Apply on the company form: https://funavry.com/careers/software-engineer-mern-req-0034", "notes": "Asks 1-2 years: React or Next.js, Node.js, PostgreSQL/MySQL or MongoDB, REST and GraphQL. AI APIs are a plus. Fit: exact stack, more experience than asked. Gap: GraphQL. Check first: the page lists PKR 500,000-700,000 a month, unusually high for 1-2 years, and the same careers page has unfinished test listings. Confirm the pay and that the role is real.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}]},
-  {"id": "decentrasec-ai-full-stack-2026-12-27", "company": "DecentraSec", "role": "AI & Full-Stack Engineer", "location": "Remote · Karachi", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-27", "link": "https://freehire.me/jobs/ai-full-stack-engineer-decentrasec-ymvv7khh", "nextAction": "Apply on the company form: https://decentrasec.com/careers/ai-full-stack-engineer", "notes": "On their site since 17 Dec. Wants TypeScript, React/Next.js, Node.js or Python, and practical work with LLMs, RAG or API design. Process: CV with live links, a short build task, a technical call. Fit: Next.js, Node, LLM features in production. Gap: RAG. No pay or years stated.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}]},
-  {"id": "acme-one-software-engineer-mern-2026-12-27", "company": "Acme One", "role": "Software Engineer (MERN)", "location": "Lahore · On-site only", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-27", "link": "https://freehire.me/jobs/full-stack-web-engineer-mern-python-applications-acme-one-mlitxnlm", "nextAction": "Apply on the company form: https://acme-one.com/jobs/software-engineer-mern/", "notes": "1-3 years. MongoDB, Express, React and Node.js, or Python. Next.js, Redux and payment gateways are a plus. Fit: exact MERN stack. Gaps: Docker and CI/CD (optional). An older advert for the same role ran in October, so ask if it is still open.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}]},
-  {"id": "applivity-mern-2026-12-27", "company": "Applivity", "role": "MEAN/MERN Full Stack Developer", "location": "Islamabad · On-site", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-27", "link": "https://freehire.me/jobs/mean-mern-full-stack-developer-applivity-pvt-ltd-uwb5a3mb", "nextAction": "Ask if the role is open through https://applivity.com/careers/ (Send your profile)", "notes": "3+ years, PKR 200,000-250,000 a month. React or Angular, Node/Express, MongoDB and SQL. Fit: React, Node, MongoDB. Gap: Docker and CI/CD are a plus. Their own careers page says no open roles today, so confirm first.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}]},
+  {"id": "funavry-software-engineer-mern-2026-12-27", "company": "Funavry Technologies", "role": "Software Engineer (MERN)", "location": "Lahore · DHA Phase 8 · Contract", "source": "freehire (company hiring systems)", "stage": "Closed", "appliedOn": "2026-12-27", "link": "https://freehire.me/jobs/full-stack-engineer-own-features-from-idea-to-launch-funavry-dkxnl6gv", "nextAction": "Closed: the page says it no longer accepts applications", "notes": "Asks 1-2 years: React or Next.js, Node.js, PostgreSQL/MySQL or MongoDB, REST and GraphQL. AI APIs are a plus. Fit: exact stack, more experience than asked. Gap: GraphQL. Check first: the page lists PKR 500,000-700,000 a month, unusually high for 1-2 years, and the same careers page has unfinished test listings. Confirm the pay and that the role is real.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}, {"date": "Jan 1", "text": "Checked: the job is closed"}]},
+  {"id": "decentrasec-ai-full-stack-2026-12-27", "company": "DecentraSec", "role": "AI & Full-Stack Engineer", "location": "Remote · Karachi", "source": "freehire (company hiring systems)", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://freehire.me/jobs/ai-full-stack-engineer-decentrasec-ymvv7khh", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "notes": "On their site since 17 Dec. Wants TypeScript, React/Next.js, Node.js or Python, and practical work with LLMs, RAG or API design. Process: CV with live links, a short build task, a technical call. Fit: Next.js, Node, LLM features in production. Gap: RAG. No pay or years stated. Said upfront: no production RAG and no post-quantum work.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}, {"date": "Jan 1", "text": "Applied on their form with the Full Stack CV"}], "due": "2027-01-08"},
+  {"id": "acme-one-software-engineer-mern-2026-12-27", "company": "Acme One", "role": "Software Engineer (MERN)", "location": "Lahore · On-site only", "source": "freehire (company hiring systems)", "stage": "Applied", "appliedOn": "2027-01-01", "link": "https://freehire.me/jobs/full-stack-web-engineer-mern-python-applications-acme-one-mlitxnlm", "nextAction": "Wait for a reply; follow up on Jan 8 if none", "notes": "1-3 years. MongoDB, Express, React and Node.js, or Python. Next.js, Redux and payment gateways are a plus. Fit: exact MERN stack. Gaps: Docker and CI/CD (optional). An older advert for the same role ran in October, so ask if it is still open.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}, {"date": "Jan 1", "text": "Applied on their form with the Full Stack CV"}], "due": "2027-01-08"},
+  {"id": "applivity-mern-2026-12-27", "company": "Applivity", "role": "MEAN/MERN Full Stack Developer", "location": "Islamabad · On-site", "source": "freehire (company hiring systems)", "stage": "Draft", "appliedOn": "2026-12-27", "link": "https://freehire.me/jobs/mean-mern-full-stack-developer-applivity-pvt-ltd-uwb5a3mb", "nextAction": "Wait: their careers page lists no open roles", "notes": "3+ years, PKR 200,000-250,000 a month. React or Angular, Node/Express, MongoDB and SQL. Fit: React, Node, MongoDB. Gap: Docker and CI/CD are a plus. Their own careers page says no open roles today, so confirm first.", "activity": [{"date": "Dec 27", "text": "Found by the daily freehire scan"}, {"date": "Jan 1", "text": "Checked again: no open roles on their page"}]},
   {"id": "thirtyzero-full-stack-2026-12-27", "company": "ThirtyZero", "role": "Full-Stack Web Developer", "location": "Lahore · Full-time", "source": "freehire (company hiring systems)", "stage": "Applied", "appliedOn": "2026-12-30", "link": "https://freehire.me/jobs/full-stack-web-developer-build-ai-enhanced-applications-thirtyzero-4mrzemvh", "nextAction": "Wait for a reply; follow up on Jan 6 if none", "notes": "Dashboards, internal tools and automations. Asked if the role is open, and for the stack and pay range.", "activity": [{"date": "Dec 30", "text": "Email sent with the full stack CV"}, {"date": "Dec 27", "text": "Found by the daily freehire scan"}], "due": "2027-01-06"},
   {"id": "threads-clientscave-junior-full-stack-2026-12-27", "company": "ClientsCave client (not named)", "role": "Junior Full-Stack Developer (AI-assisted), freelance", "location": "Remote · Worldwide · US client", "source": "Threads (@johangozlan)", "stage": "Draft", "appliedOn": "2026-12-27", "link": "https://www.threads.com/@johangozlan/post/DhZz9bNmE2g", "nextAction": "Read the brief: https://clientscave.com/requirements/5c7d19eb-5309-4551-a55f-05b7ca67c05f. Contact only if it costs no money", "notes": "USD 15 an hour, 1-3 years. Finish and release an existing platform: React, Next.js, Node/Express, Expo/React Native, PostgreSQL, MongoDB, using Claude Code and Codex. Very close fit. Gaps: Docker, AWS, telephony. Watch out: the site asks for 6 Stars (its own credits) to open the chat, and the client is not named.", "activity": [{"date": "Dec 27", "text": "Found by the daily Threads scan"}]},
 ];
@@ -6586,13 +7035,13 @@ const seededOutreach: Outreach[] = [
   {"id": "ai-augment-lab-ai-engineer-2026-12-26", "name": "Hiring team", "company": "Augment Lab", "title": "AI Engineer", "region": "Remote · Pakistan · years not stated", "linkedin": "https://www.augmentlab.co/careers/ai-engineer", "status": "Draft ready", "angle": "Shipped AI product work: front ends of 2 AI SaaS products and scheduled AI agents.", "researchNote": "Company careers page, read 26 Dec 2026, no date on it. Apply by the form; a contact address is in the private list. Gaps: strong Python, RAG, evaluation. Apply for their Frontend Engineer role first.", "message": "Not drafted: email after your AI-engineering prep. The contact email is in your private list (Career/Job-Outreach/AI-Engineering-Posts.md).", "shared": "Nothing sent", "track": "ai-engineering"},
   {"id": "ai-citizen-textile-ai-associate-2026-12-26", "name": "Hiring team", "company": "Citizen Textile Mills", "title": "AI & Digital Transformation Associate", "region": "Karachi · On-site · 0–2 yrs · fallback", "linkedin": "https://www.linkedin.com/jobs/view/4504268656/", "status": "Draft ready", "angle": "Workflow automation (n8n) and daily AI tools; the level matches.", "researchNote": "LinkedIn job, 26 Dec 2026, 2 applicants at scan. Staff training and Microsoft Power Platform work, not AI engineering. Gap: Power Apps, Power Automate, Power BI.", "message": "Not drafted: apply after your AI-engineering prep. No email published: use Easy Apply on LinkedIn.", "shared": "Nothing sent", "track": "ai-engineering"},
   {"id": "at-web-technologies-full-stack-2026-12-26", "name": "Arshad Iqbal", "company": "At Web Technologies", "title": "Full Stack Developer (3-month contract)", "region": "Remote", "linkedin": "https://www.linkedin.com/in/mrarshadiqbal/", "status": "Draft ready", "angle": "React/Next.js and Node.js, with AI features shipped in 2 SaaS products and 8 Upwork contracts at 100% Job Success.", "researchNote": "LinkedIn posts, 26 Dec 2026, under an hour old at the scan, 2 reactions. Apply by DM or comment. He posted several similar contract roles at once with no pay: ask about the client, the pay and the start date. A similar Software Engineer role asks 3+ years and cloud deployment.", "message": "Not drafted: write 4–5 lines in your own words (see angle)", "shared": "Nothing sent"},
-  {"id": "techyza-full-stack-ai-2026-12-26", "name": "Nasir Naseer", "company": "Techyza", "title": "Full-Stack / AI Developer", "region": "Remote · Pakistan named · Edinburgh and Rawalpindi", "linkedin": "https://www.linkedin.com/in/nasir-naseer/", "status": "Draft ready", "angle": "They ask for live links: apps on both stores, an npm package, and a client site from Lighthouse 82 to 100.", "researchNote": "LinkedIn post, 26 Dec 2026, 9 reactions, 30 comments; general email in the private list. ERP, POS, CRM and AI agent work. Gaps: no ERP or POS; the agency is mostly WordPress/PHP, so ask about the stack and pay.", "message": "Not drafted: write 4–5 lines in your own words (see angle)", "shared": "Nothing sent"},
+  {"id": "techyza-full-stack-ai-2026-12-26", "name": "Nasir Naseer", "company": "Techyza", "title": "Full-Stack / AI Developer", "region": "Remote · Pakistan named · Edinburgh and Rawalpindi", "linkedin": "https://www.linkedin.com/in/nasir-naseer/", "status": "Sent", "angle": "They ask for live links: apps on both stores, an npm package, and a client site from Lighthouse 82 to 100.", "researchNote": "LinkedIn post, 26 Dec 2026, 9 reactions, 30 comments; general email in the private list. ERP, POS, CRM and AI agent work. Gaps: no ERP or POS; the agency is mostly WordPress/PHP, so ask about the stack and pay.", "message": "Applied on Jan 1 with the Full Stack CV.", "shared": "Full Stack CV"},
   {"id": "ai-at-web-technologies-ai-agent-developer-2026-12-26", "name": "Arshad Iqbal", "company": "At Web Technologies", "title": "AI Agent & Automation Developer (3-month contract)", "region": "Remote · years not stated", "linkedin": "https://www.linkedin.com/in/mrarshadiqbal/", "status": "Draft ready", "angle": "n8n, Node.js APIs and scheduled AI agents; JavaScript is accepted, not only Python.", "researchNote": "LinkedIn post, 26 Dec 2026, 4 reactions. Apply by DM or comment. Gap: no agent framework (LangGraph, CrewAI) in production.", "message": "Not drafted: no email published. Contact him by LinkedIn DM; you can mention it in the same message as the Full Stack role.", "shared": "Nothing sent", "track": "ai-engineering"},
-  {"id": "midline-mobile-engineer-2026-12-27", "name": "Hiring team", "company": "Midline", "title": "Mobile Engineer", "region": "Remote · anywhere", "linkedin": "https://careers.usemidline.com/careers/mobile-engineer", "status": "Draft ready", "angle": "Only mobile developer at Hopn: took two React Native apps from nothing to both stores in 4 months, which is what this role asks for.", "researchNote": "LinkedIn post, 26 Dec 2026, about 11 h old, 2 reactions. Monitoring tool for APIs and web apps, in beta, small team in Abuja. First mobile product, from first decision to release; React Native accepted. Apply by form. Check: very small company, no pay or contract terms given.", "message": "Not drafted: write 4–5 lines in your own words (see angle)", "shared": "Nothing sent"},
+  {"id": "midline-mobile-engineer-2026-12-27", "name": "Hiring team", "company": "Midline", "title": "Mobile Engineer", "region": "Remote · anywhere", "linkedin": "https://careers.usemidline.com/careers/mobile-engineer", "status": "Draft ready", "angle": "Only mobile developer at Hopn: took two React Native apps from nothing to both stores in 4 months, which is what this role asks for.", "researchNote": "LinkedIn post, 26 Dec 2026, about 11 h old, 2 reactions. Monitoring tool for APIs and web apps, in beta, small team in Abuja. First mobile product, from first decision to release; React Native accepted. Apply by form. Check: very small company, no pay or contract terms given.", "message": "Not sent: the form needs a public CV link and your own view of their dashboard, which needs an account.", "shared": "Nothing sent"},
   {"id": "danvora-software-engineer-2026-12-27", "name": "Hiring team", "company": "Danvora", "title": "Software Engineer (AI-assisted development)", "region": "Remote · Pakistan · 7 PM-4 AM", "linkedin": "https://www.linkedin.com/company/danvora/", "status": "Sent", "angle": "Uses Claude Code daily, shipped LLM features in 2 SaaS products, n8n; asks 1-2 years.", "researchNote": "Their LinkedIn post, about 22 Dec 2026, 1 reaction; seen again in a job round-up on 27 Dec. Automation agency. Resume and portfolio by email (address in the private list), then a coding test. Gaps: AWS and Python. No pay given; full-time, part-time or contract.", "message": "Emailed on Dec 30 with the full stack CV.", "shared": "Full stack CV"},
   {"id": "mytech-react-native-2026-12-27", "name": "Hiring team", "company": "MyTech Solutions", "title": "React Native Developer", "region": "Remote · Pakistan · 2+ yrs", "linkedin": "https://mytechrcm.com/showCareerDetail.html?id=18", "status": "Sent", "angle": "Hopn's two live React Native apps are exact proof; TypeScript and Expo too.", "researchNote": "LinkedIn post, 26 Dec 2026, about 12 h old, 1 reaction. 2 positions, deadline 16 Jan 2027. You already emailed them on 24 and 25 Dec for web roles and have no reply, so use the form for this one. Gap: Redux is asked for.", "message": "Applied through their careers form on Dec 30.", "shared": "React Native CV"},
   {"id": "ai-kamayi-ai-specialist-2026-12-27", "name": "Hiring team", "company": "Kamayi", "title": "AI Specialist, GenAI & Automation", "region": "Johar Town, Lahore · on-site · 2-3 yrs", "linkedin": "https://www.thebriefed.co/job/ai-specialist-genai-automation-kamayipk-lahore", "status": "Draft ready", "angle": "n8n, LLM APIs and scheduled AI agents; no Python or model training asked.", "researchNote": "Job board listing taken from LinkedIn, about 24 Dec 2026. Prompting, ChatGPT/Claude/Gemini, Make, Zapier or n8n, API integrations, AI agents. Email in the private list. You wrote to Kamayi on 20 Dec about a web role and have no reply.", "message": "Not drafted: email after your AI-engineering prep. The contact email is in your private list (Career/Job-Outreach/AI-Engineering-Posts.md).", "shared": "Nothing sent", "track": "ai-engineering"},
-  {"id": "thedesigners-junior-full-stack-2026-12-27", "name": "Hiring team", "company": "thedesigners", "title": "Junior Full-Stack Web Developer (freelance)", "region": "Remote · contract", "linkedin": "https://www.linkedin.com/company/thedesigners-studio/posts/", "status": "Draft ready", "angle": "Next.js, React and TypeScript from Figma designs; maps and booking flows built at Hopn; a client site from Lighthouse 82 to 100.", "researchNote": "LinkedIn post, 26 Dec 2026, about 12 h old, 8 reactions. One website for a hearing-care client: bookings, e-commerce, accounts. Apply by Google form (link in the post); no location limit given. Gaps: Razorpay, Zoho. Check: Bengaluru studio, junior level, no budget given, so ask the pay and whether they can pay someone in Pakistan.", "message": "Not drafted: write 4–5 lines in your own words (see angle)", "shared": "Nothing sent"},
+  {"id": "thedesigners-junior-full-stack-2026-12-27", "name": "Hiring team", "company": "thedesigners", "title": "Junior Full-Stack Web Developer (freelance)", "region": "Remote · contract", "linkedin": "https://www.linkedin.com/company/thedesigners-studio/posts/", "status": "Sent", "angle": "Next.js, React and TypeScript from Figma designs; maps and booking flows built at Hopn; a client site from Lighthouse 82 to 100.", "researchNote": "LinkedIn post, 26 Dec 2026, about 12 h old, 8 reactions. One website for a hearing-care client: bookings, e-commerce, accounts. Apply by Google form (link in the post); no location limit given. Gaps: Razorpay, Zoho. Check: Bengaluru studio, junior level, no budget given, so ask the pay and whether they can pay someone in Pakistan.", "message": "Applied on Jan 1 on their Google form.", "shared": "Links only"},
   {"id": "khodexa-mern-react-native-2026-12-28", "name": "Hiring team", "company": "Khodexa", "title": "MERN Stack Developer (also hires React Native)", "region": "Islamabad · on-site · 6 months to 1 year", "linkedin": "https://khodexa.com/careers", "status": "Not a fit", "angle": "Two live React Native apps and 3.5 years of React, Node.js and MongoDB; ask for a mid-level seat.", "researchNote": "LinkedIn post, 27 Dec 2026, about 15 h old, 18 reactions. Deadline 15 Jan 2027. Their careers page says they hire MERN and React Native all year. Email in the private list. Gaps: junior level, so ask the pay range; on-site.", "message": "Skipped on Dec 30: asks for 1 year of experience at most.", "shared": "Nothing sent"},
   {"id": "techkoders-software-developer-2026-12-28", "name": "Hiring team", "company": "TechKoders", "title": "Software Developer (IT / AI)", "region": "Johar Town, Lahore · full-time · 3+ yrs", "linkedin": "https://techkoders.com/contact.html", "status": "Sent", "angle": "3.5 years, AI features in 2 products, foreign clients on Upwork.", "researchNote": "LinkedIn post, 27 Dec 2026, about 10 h old, 1 reaction. Staffing company with clients in the US, UK, Australia and the Gulf. Email and subject line in the private list. No stack given: ask for it.", "message": "Emailed on Dec 30 with the full stack CV.", "shared": "Full stack CV"},
   {"id": "quickhyre-full-stack-2026-12-28", "name": "Dhanraj G", "company": "QuickHyre AI", "title": "Full-Stack Developer, junior to mid-level (React, TypeScript, Supabase)", "region": "Remote · contract", "linkedin": "https://www.linkedin.com/in/dhanraj-shinemaven/", "status": "Draft ready", "angle": "React, TypeScript and Supabase are all in LenaDena; React and TypeScript daily for 3.5 years.", "researchNote": "LinkedIn post, 28 Dec 2026, about 1 h old, 20 reactions. Start within 1-2 weeks. Check first: the client is not named and applying means signing up on their platform. Ask by DM who the client is and whether Pakistan is accepted.", "message": "Not drafted: write 4–5 lines in your own words (see angle)", "shared": "Nothing sent"},
