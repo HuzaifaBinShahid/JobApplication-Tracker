@@ -1799,18 +1799,18 @@ const seededApplications: Application[] = [
     role: "Agentic AI Mobile App Developer (React Native / Expo)",
     location: "Lahore (Johar Town) · on-site",
     source: "LinkedIn company post · direct email (daily scan)",
-    stage: "Applied",
+    stage: "Closed",
     appliedOn: "2026-11-13",
     link: "https://www.linkedin.com/company/nessovo-technologies/",
-    nextAction: "Wait for a reply; be ready to show LenaDena and talk about AI agents",
-    due: "2026-11-20",
+    nextAction: "None: they already hired someone",
     contact: "hr@nessovo.com",
     notes: "CV tailored to React Native + AI: Hopn apps on both stores in 4 months, Boolmind scheduled AI agents and LLM integration, LenaDena (Expo + Fastify + Supabase), Claude Code and Claude 101. Their post also wants EAS Build/Submit and streaming chat UIs, which the CV does not claim. Sent with GitHub, LenaDena and repocards links.",
     activity: [
       {
         date: "Nov 13",
         text: "Email sent with a CV tailored to the role"
-      }
+      },
+      { date: "Jan 2", text: "They said on WhatsApp that the position is filled" },
     ]
   },
   {
